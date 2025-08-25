@@ -1,0 +1,33 @@
+{
+  "logos": [
+    {
+      "brandName": "Shri Kuber Jewellers",
+      "url": "skj.png",
+      "altText": "The official Shri Kuber Jewellers logo",
+      "format": "PNG"
+    },
+    {
+      "brandName": "Infinity",
+      "url": "infinity.png",
+      "altText": "Infinity brand logo",
+      "format": "PNG"
+    },
+    {
+      "brandName": "Holistic Jeevan Dhara Foundation",
+      "url": "holistic-jeevan-dhara-foundation.png",
+      "altText": "Holistic Jeevan Dhara Foundation logo",
+      "format": "PNG"
+    },
+    {
+      "brandName": "Anant Industries",
+      "url": "priya-anant.jpeg",
+      "altText": "Anant Industries logo",
+      "format": "PNG"
+    },
+    {
+      "brandName": "Salveza Pharmaceuticals",
+      "url": "salveza-pharmaceuticals.png",
+      "altText": "Salveza Pharmaceuticals logo"
+    }
+  ]
+}

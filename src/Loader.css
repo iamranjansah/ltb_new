@@ -1,0 +1,115 @@
+/* Loader.css - Custom overrides and additional styles */
+
+/* Custom animations and effects that extend Tailwind */
+.loader-container {
+    /* Add subtle texture or pattern if needed */
+    background: linear-gradient(135deg, #ffffff 0%, #f8fafc 100%);
+}
+
+/* Enhanced logo styling */
+.logo-image {
+    /* Ensure logo looks crisp and professional */
+    filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.1));
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.logo-image:hover {
+    transform: scale(1.05);
+    filter: drop-shadow(0 8px 16px rgba(0, 0, 0, 0.15));
+}
+
+/* Portfolio items enhanced styling */
+.portfolio-item {
+    /* Add subtle lift effect */
+    transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+    border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.portfolio-item:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+/* Progress bar enhancements */
+.progress-bar-fill {
+    /* Add subtle glow effect */
+    box-shadow: 0 0 20px rgba(139, 92, 246, 0.3);
+    position: relative;
+}
+
+.progress-bar-fill::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+    animation: shimmer 2s infinite;
+}
+
+/* Company name gradient enhancement */
+.company-name-gradient {
+    /* Add subtle text shadow for depth */
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.1));
+}
+
+/* Additional custom animations */
+@keyframes shimmer {
+    0% { transform: translateX(-100%); }
+    100% { transform: translateX(200%); }
+}
+
+@keyframes floatUp {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+}
+
+/* Custom responsive overrides */
+@media (max-width: 768px) {
+    .portfolio-grid {
+        grid-template-columns: repeat(2, 1fr) !important;
+        max-width: 400px !important;
+        gap: 1rem !important;
+    }
+
+    .logo-image {
+        width: 4rem !important;
+        height: 4rem !important;
+    }
+
+    .company-name {
+        font-size: 2rem !important;
+    }
+
+    .progress-container {
+        width: 320px !important;
+    }
+}
+
+@media (max-width: 480px) {
+    .portfolio-grid {
+        grid-template-columns: 1fr !important;
+        max-width: 280px !important;
+    }
+
+    .progress-container {
+        width: 280px !important;
+    }
+
+    .company-name {
+        font-size: 1.75rem !important;
+    }
+}
+
+/* Enhance loading dots animation */
+.loading-dot {
+    animation: bounce 1.5s ease-in-out infinite, floatUp 3s ease-in-out infinite;
+}
+
+/* Dark mode support (if needed later) */
+@media (prefers-color-scheme: dark) {
+    .loader-container {
+        /* Dark mode overrides can be added here if needed */
+    }
+}
