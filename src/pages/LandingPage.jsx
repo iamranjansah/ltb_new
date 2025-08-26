@@ -99,11 +99,10 @@ export default function LandingPage() {
                         </div>
                         <div className="aspect-video w-full border-4 border-purple-500 rounded-b-2xl flex items-center justify-center bg-gradient-to-br from-gray-50 to-gray-100 shadow-xl p-3">
                             <iframe
-                                src="https://www.youtube.com/embed/vB2LCDN4Hag?autoplay=0&mute=0&loop=0&playlist=vB2LCDN4Hag&controls=0&modestbranding=1&showinfo=0"
-                                title="YouTube video"
+                                src="https://www.youtube.com/embed/vB2LCDN4Hag?autoplay=0&mute=0&loop=0&playlist=vB2LCDN4Hag&controls=1&modestbranding=1&rel=0"
                                 allow="autoplay; encrypted-media"
                                 allowFullScreen
-                                className="w-full h-full rounded-2xl"
+                                className="w-full h-full"
                             />
                         </div>
                     </div>
@@ -493,23 +492,23 @@ export default function LandingPage() {
                     </div>
 
                     <div className="flex justify-center">
-                        <Button
-                            size="lg"
-                            className="relative w-full sm:w-auto
-                             bg-gradient-to-r from-[#101a4b] to-purple-400
-                             hover:from-purple-500 hover:to-purple-600
-                             text-white mt-16
-                             px-6 sm:px-12 py-4 sm:py-10
-                             text-lg sm:text-3xl font-bold
-                             rounded-full shadow-xl hover:shadow-2xl
-                             transform hover:scale-105 transition-all duration-300
-                             mb-10 sm:mb-16 hover:cursor-pointer overflow-hidden"
+                            <Button
+                                size="lg"
+                                className="relative w-full sm:w-auto
+                                 bg-gradient-to-r from-[#101a4b] to-purple-400
+                                 hover:from-purple-500 hover:to-purple-600
+                                 text-white mt-16
+                                 px-6 sm:px-12 py-4 sm:py-10
+                                 text-lg sm:text-3xl font-bold
+                                 rounded-full shadow-xl hover:shadow-2xl
+                                 transform hover:scale-105 transition-all duration-300
+                                 mb-10 sm:mb-16 hover:cursor-pointer overflow-hidden"
 
-                            onClick={handleClick}
-                        >
-                            <span className="absolute inset-0 bg-gradient-to-r from-transparent via-white/70 to-transparent translate-x-[-100%] animate-shine"></span>
-                            <span className="relative z-10">Book Free Consultation Now</span>
-                        </Button>
+                                onClick={handleClick}
+                            >
+                                <span className="absolute inset-0 bg-gradient-to-r from-transparent via-white/70 to-transparent translate-x-[-100%] animate-shine"></span>
+                                <span className="relative z-10">Book Free Consultation Now</span>
+                            </Button>
                     </div>
 
                 </div>

@@ -50,7 +50,7 @@ const Header = () => {
             {/* Mobile Menu */}
             {menuOpen && (
                 <div className="md:hidden absolute top-[100%] left-0 w-full bg-[#1d2158] text-white flex flex-col items-center py-6 gap-6 shadow-lg z-40 animate-slide-down">
-                    {/*<Link to="/" onClick={() => setMenuOpen(false)}>Home</Link>*/}
+                    <Link to="/" onClick={() => setMenuOpen(false)}>Home</Link>
                     <Link to="/#services" onClick={() => setMenuOpen(false)}>Services</Link>
                     <Link to="/portfolio" onClick={() => setMenuOpen(false)}>Portfolio</Link>
                     <Link to="/about" onClick={() => setMenuOpen(false)}>About</Link>

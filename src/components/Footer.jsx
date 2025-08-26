@@ -67,11 +67,11 @@ const Footer = () => {
                             hello@letsteamb.com
                         </a>
                         <a
-                            href="tel:+919876547894"
+                            href="tel:+918084887770"
                             className="flex items-center gap-2 text-lg sm:text-base font-normal text-white/80 hover:text-purple-200 transition-colors"
                         >
                             <FontAwesomeIcon icon={faPhone} className="text-white/70" />
-                            +91 98765 47894
+                            +91 80848 87770
                         </a>
                         <div className={`w-[70%] text-white/70 flex items-start justify-start gap-2`}>
                             <FontAwesomeIcon icon={faLocationDot} className={`mt-[0.1rem]`}/>
@@ -93,7 +93,7 @@ const Footer = () => {
                 <div className="flex items-end justify-center gap-6 sm:gap-8">
                     <Link to="/privacy-policy" className="text-sm hover:text-white transition-colors">Privacy Policy</Link>
                     <Link to="/terms-and-conditions" className="text-sm hover:text-white transition-colors">Terms Of Use</Link>
-                    <Link to="/sitemap.xml" className="text-sm hover:text-white transition-colors">Site Map</Link>
+                    <a href="/sitemap.xml" className="text-sm hover:text-white transition-colors">Site Map</a>
                 </div>
             </div>
         </footer>

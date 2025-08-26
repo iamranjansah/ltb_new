@@ -23,7 +23,7 @@ const App = () => {
                 {/* Show WhatsApp button on all pages EXCEPT Landing Page */}
                 {location.pathname !== "/join-us" && (
                     <FloatingWhatsApp
-                        phoneNumber="+918371838860"
+                        phoneNumber="+918084887770"
                         accountName="Let's TeamB"
                         allowEsc
                         allowClickAway
