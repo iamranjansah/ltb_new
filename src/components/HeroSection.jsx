@@ -15,7 +15,6 @@ const HeroSection = () => {
                     {/* Hero Section Content */}
                     <div className="flex flex-col items-center justify-center gap-6 mt-10 sm:mt-0 sm:gap-8 w-full">
                         <div className="flex flex-col items-center justify-center text-white gap-4 w-full">
-                            {/* --- MODIFIED: Added xl styles for font size and width --- */}
                             <div className="flex items-start gap-2 w-full sm:w-[90%] md:w-[95%] lg:[70%] relative text-[1.6rem] xs:text-[2rem] md:text-[3rem] lg:text-[4rem]">
                                 <FontAwesomeIcon icon={faAngleRight} className="absolute text-[#B589D6] rotate-25 -top-6 sm:-top-4 left-0 lg:left-5" />
                                 <h1 className="font-lato text-center leading-tight md:leading-[3.5rem] lg:leading-[4.5rem]">
