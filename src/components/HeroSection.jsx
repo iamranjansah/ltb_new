@@ -3,6 +3,7 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faAngleRight, faCircleArrowDown, faLocationArrow } from "@fortawesome/free-solid-svg-icons";
 import Header from "./Header.jsx";
 import {Link} from "react-router-dom"
+import CalendlyButton from "@/components/CalendlyButton.jsx";
 
 const HeroSection = () => {
     return (
@@ -32,13 +33,14 @@ const HeroSection = () => {
                         </div>
 
                         <div className="flex flex-col md:flex-row items-center justify-center gap-4 sm:gap-6 md:gap-10">
-                            <button
-                                className="rounded-full px-6 py-3 bg-gradient-to-tr from-purple-500 to-purple-300 text-white text-sm sm:text-base md:text-lg shadow-md hover:opacity-90 transition-all duration-300 hover:cursor-pointer"
-                                onClick={() => window.open('https://calendly.com/letsteamb/quick-chat', '_blank')}
-                            >
-                                Free Consultation
-                                <FontAwesomeIcon icon={faLocationArrow} className="ml-2" />
-                            </button>
+                            <CalendlyButton />
+                            {/*<button*/}
+                            {/*    className="rounded-full px-6 py-3 bg-gradient-to-tr from-purple-500 to-purple-300 text-white text-sm sm:text-base md:text-lg shadow-md hover:opacity-90 transition-all duration-300 hover:cursor-pointer"*/}
+                            {/*    onClick={() => window.open('https://calendly.com/letsteamb/quick-chat', '_blank')}*/}
+                            {/*>*/}
+                            {/*    Free Consultation*/}
+                            {/*    <FontAwesomeIcon icon={faLocationArrow} className="ml-2" />*/}
+                            {/*</button>*/}
                             <Link to="/about" className="text-white text-base sm:text-lg md:text-xl transition-all hover:underline underline-offset-8">
                                 See Our Work
                                 <FontAwesomeIcon icon={faCircleArrowDown} className="ml-2 transform animate-bounce transition-transform duration-300" />

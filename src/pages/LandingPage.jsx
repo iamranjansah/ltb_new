@@ -3,6 +3,7 @@ import React, { useState, useEffect } from "react";
 import { Button } from "@/components/ui/button.jsx";
 import { Card, CardContent } from "@/components/ui/card.jsx";
 import { logos } from "../data/logoTestimonial.json";
+import CalendlyButton from "@/components/CalendlyButton.jsx";
 
 export default function LandingPage() {
     const [timeLeft, setTimeLeft] = useState(300); // 1 hour in seconds
@@ -527,20 +528,7 @@ export default function LandingPage() {
                     <div className="text-base sm:text-lg font-semibold">
                         🎉 Limited Time Offer – Boost Your Business Today!
                     </div>
-                    <Button
-                        className="relative w-full sm:w-auto
-                         bg-gradient-to-r from-[#101a4b] to-purple-400
-                         hover:from-purple-500 hover:to-purple-600
-                         text-white
-                         px-6 sm:px-8 py-4 sm:py-5
-                         text-base sm:text-lg font-bold
-                         rounded-2xl shadow-xl hover:shadow-2xl
-                         transform hover:scale-105 transition-all duration-300
-                         hover:cursor-pointer overflow-hidden"
-                    >
-                        <span className="absolute inset-0 bg-gradient-to-r from-transparent via-white/70 to-transparent translate-x-[-100%] animate-shine"></span>
-                        Book Now
-                    </Button>
+                    <CalendlyButton />
                 </div>
             </div>
         </div>

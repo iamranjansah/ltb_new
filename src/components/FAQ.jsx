@@ -8,29 +8,55 @@ const Faq = () => {
 
     const faqs = [
         {
-            question: "What is a digital agency?",
+            question: "How long does it take to see results from digital marketing campaigns?",
             answer:
-                "A digital agency is a company that provides a comprehensive range of online marketing services to help businesses grow their presence and achieve their goals on the internet. Think of them as a strategic partner focused on all things digital, from your website and social media to your ranking on Google.",
+                "The timeline depends on the service. SEO typically takes 3–6 months for noticeable ranking improvements. Paid ads like Google or Meta Ads can start delivering leads in just a few days. Social media and content marketing usually show engagement growth within 1–3 months.",
         },
         {
-            question: "What services does a digital agency typically offer?",
+            question: "Why should I choose Let's Team B as my digital marketing agency?",
             answer:
-                "A full-service digital agency usually offers a suite of services, including: Search Engine Optimization (SEO), Pay-Per-Click (PPC) Advertising, Social Media Marketing (SMM), Content Marketing, Web Design and Development, and Email Marketing.",
+                "Let’s Team B is more than just an agency — we’re your growth partner. We blend creativity with data-driven strategies, focus on ROI, and offer complete transparency through performance reports. Plus, our services are tailored to startups, local businesses, and growing brands.",
         },
         {
-            question: "What are the benefits of hiring an agency over an in-house team?",
+            question: "Do you offer website design and development services?",
             answer:
-                "Key benefits include access to a full team of experts for less than the cost of one new hire, savings on expensive marketing software subscriptions, scalability to grow your marketing efforts as needed, and gaining a fresh, outside perspective on your business strategy.",
+                "Yes! We build fast, responsive, and SEO-friendly websites that are optimized for user experience and conversions. Our service includes CMS integration (like WordPress or headless CMS), eCommerce setup, page speed optimization, and training for your team.",
         },
         {
-            question: "How much does it cost to work with a digital agency?",
+            question: "How does SEO help my business grow online?",
             answer:
-                "Costs vary based on the services needed. Common pricing models include monthly retainers for ongoing work (often starting around ₹25,000 in India), fixed project-based fees for tasks like a website build, or hourly rates for consultation. Always ask for a detailed proposal first.",
+                "SEO improves your visibility on Google, bringing in more organic traffic and qualified leads. We focus on keyword targeting, technical SEO, backlink building, and local SEO to help you outrank competitors and dominate your niche.",
         },
         {
-            question: "What should I look for when choosing the right digital agency?",
+            question:
+                "Can you help me rank in local search results (like 'Digital Marketing Agency in Pune')?",
             answer:
-                "Look for an agency with proven results (ask for case studies), transparency in their process and pricing, clear communication, and a data-driven approach that focuses on measuring your return on investment (ROI). A good cultural fit is also essential.",
+                "Yes. We specialize in local SEO. We optimize your Google My Business profile, build local citations, create location-specific landing pages, and help you appear in the Google Map Pack for city-based searches like 'SEO agency in Pune' or 'digital marketing in Delhi'.",
+        },
+        {
+            question: "What services are included in your ad campaign management?",
+            answer:
+                "We manage complete ad funnels — from strategy and creatives to execution and reporting. Our services include Google Ads (Search, Display, YouTube), Meta Ads (Facebook & Instagram), retargeting, lead generation forms, A/B testing, and analytics setup.",
+        },
+        {
+            question: "Do you also handle social media marketing and management?",
+            answer:
+                "Absolutely. We offer end-to-end social media solutions — from creative content and reels to community engagement and paid ads. We work across Facebook, Instagram, LinkedIn, and YouTube, and track performance to optimize engagement and reach.",
+        },
+        {
+            question: "Can small businesses afford your services?",
+            answer:
+                "Yes. We work with startups, local businesses, and solo entrepreneurs. Our packages are flexible, starting at just ₹15,000/month. We tailor each strategy to match your budget and growth goals.",
+        },
+        {
+            question: "How do you track marketing performance and ROI?",
+            answer:
+                "We track metrics like leads generated, ROI, CTR, conversions, CPA, website traffic, and keyword rankings. You receive monthly reports with insights, performance reviews, and strategy recommendations.",
+        },
+        {
+            question: "Do you offer support and maintenance after project delivery?",
+            answer:
+                "Yes. We offer ongoing maintenance packages covering website updates, ad account health checks, analytics tracking, SEO audits, and more — ensuring your business stays optimized and secure.",
         },
     ];
 

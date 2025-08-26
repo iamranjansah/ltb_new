@@ -7,7 +7,7 @@ import {
     faLinkedinIn,
     faInstagram
 } from "@fortawesome/free-brands-svg-icons";
-import { faEnvelope, faPhone } from "@fortawesome/free-solid-svg-icons";
+import {faEnvelope, faLocationDot, faPhone} from "@fortawesome/free-solid-svg-icons";
 
 const Footer = () => {
     return (
@@ -73,20 +73,10 @@ const Footer = () => {
                             <FontAwesomeIcon icon={faPhone} className="text-white/70" />
                             +91 98765 47894
                         </a>
-                    </div>
-
-                    {/* Google Map */}
-                    <div className="mt-4 w-full h-40 rounded-lg overflow-hidden shadow-lg">
-                        <iframe
-                            title="Google Map"
-                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3559.398409205573!2d80.94616621504442!3d26.84670878315782!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x399957f4e7ff0b2b%3A0xa9f07ec7ae95e3e9!2sLucknow%2C%20Uttar%20Pradesh!5e0!3m2!1sen!2sin!4v1678183247089!5m2!1sen!2sin"
-                            width="100%"
-                            height="100%"
-                            style={{ border: 0 }}
-                            allowFullScreen=""
-                            loading="lazy"
-                            referrerPolicy="no-referrer-when-downgrade"
-                        ></iframe>
+                        <div className={`w-[70%] text-white/70 flex items-start justify-start gap-2`}>
+                            <FontAwesomeIcon icon={faLocationDot} className={`mt-[0.1rem]`}/>
+                            <span>Jagatipota, Kolkata, West Bengal - 700099</span>
+                        </div>
                     </div>
                 </div>
 

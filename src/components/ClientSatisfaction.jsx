@@ -3,30 +3,29 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faAngleRight } from "@fortawesome/free-solid-svg-icons";
 
 const ClientSatisfaction = () => {
-    // Dummy images for demonstration
     const mainImage = "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?w=800&q=80";
     const decorationImage = "https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=800&q=80";
 
     return (
-        // Use responsive padding for the main container
-        <div className="flex items-center justify-center py-16 px-4 sm:px-6 lg:py-24 lg:px-8 font-poppins w-full">
+        <div className="flex items-center justify-center py-16 px-4 sm:px-6 lg:py-24 lg:px-8 font-poppins w-full overflow-hidden">
             <div className="flex flex-col items-center justify-center gap-16 lg:gap-20 max-w-7xl mx-auto">
-                {/* Main content: stacks vertically on mobile, side-by-side on large screens */}
+
+                {/* Main content */}
                 <div className="flex flex-col lg:flex-row items-center justify-center gap-12 lg:gap-16 w-full">
 
-                    {/* Image Section - FIX: Added min-w-0 to prevent overflow in flex context */}
+                    {/* Image Section */}
                     <div className="relative w-full lg:w-1/2 flex justify-center lg:justify-start min-w-0">
                         <div className="relative w-full max-w-md lg:max-w-none">
-                            {/* FIX: Added overflow-hidden to cleanly clip the image to the rounded border */}
-                            <div className="relative h-96 lg:h-[28rem] rounded-3xl shadow-lg overflow-hidden">
+                            <div className="relative w-full h-72 sm:h-96 lg:h-[28rem] rounded-3xl shadow-lg overflow-hidden">
                                 <img
                                     src={mainImage}
                                     alt="Client satisfaction"
-                                    className="object-cover w-full h-full"
+                                    className="object-cover w-full h-full rounded-3xl"
                                 />
                             </div>
-                            {/* Decorative overlay box: positioning adjusted for robustness */}
-                            <div className="absolute -bottom-6 -right-6 w-36 h-48 md:w-48 md:h-56 lg:bottom-8 lg:right-[-2rem] lg:w-[12rem] lg:h-[14rem] rounded-3xl bg-gray-100 shadow-xl border-4 border-white">
+
+                            {/* Decorative overlay - hidden on mobile */}
+                            <div className="hidden sm:block absolute -bottom-6 -right-6 w-28 h-36 md:w-48 md:h-56 lg:bottom-8 lg:right-[-2rem] lg:w-[12rem] lg:h-[14rem] rounded-3xl bg-gray-100 shadow-xl border-4 border-white">
                                 <img
                                     src={decorationImage}
                                     alt="Satisfied team"
@@ -36,7 +35,7 @@ const ClientSatisfaction = () => {
                         </div>
                     </div>
 
-                    {/* Text Section - FIX: Added min-w-0 for robustness */}
+                    {/* Text Section */}
                     <div className="flex flex-col items-start justify-start gap-5 w-full lg:w-1/2 mt-8 lg:mt-0 min-w-0">
                         <div className="text-center px-6 py-1.5 bg-purple-200 text-purple-800 rounded-full font-lato text-sm">
                             Client Satisfaction
@@ -49,7 +48,7 @@ const ClientSatisfaction = () => {
                             Our dedicated team provides unparalleled support, ensuring your business has the reliable foundation it needs to flourish. We're committed to your success every step of the way.
                         </p>
 
-                        {/* Sub-points section */}
+                        {/* Sub-points */}
                         <div className="flex flex-col sm:flex-row items-start justify-start gap-6 mt-4 w-full">
                             <div className="flex-1">
                                 <h3 className="font-bold text-lg text-[#101a4b]">High Standard</h3>
@@ -63,10 +62,10 @@ const ClientSatisfaction = () => {
                     </div>
                 </div>
 
-                {/* Horizontal divider */}
+                {/* Divider */}
                 <div className="w-full h-[1px] bg-gray-200 my-4"></div>
 
-                {/* Stats Section: 2x2 grid on mobile, 4 columns on medium+ screens */}
+                {/* Stats */}
                 <div className="grid grid-cols-2 md:grid-cols-4 gap-x-4 gap-y-8 justify-between w-full text-center">
                     <div className="flex flex-col items-center justify-center">
                         <h3 className="bg-gradient-to-b from-purple-500 to-purple-300 inline-block text-transparent bg-clip-text text-4xl sm:text-5xl lg:text-6xl font-bold">50+</h3>
@@ -77,7 +76,7 @@ const ClientSatisfaction = () => {
                         <p className="text-gray-600 text-sm md:text-base">Client Satisfaction</p>
                     </div>
                     <div className="flex flex-col items-center justify-center">
-                        <h3 className="bg-gradient-to-b from-purple-500 to-purple-300 inline-block text-transparent bg-clip-text text-4xl sm:text-5xl lg:text-6xl font-bold">20K+</h3>
+                        <h3 className="bg-gradient-to-b from-purple-500 to-purple-300 inline-block text-transparent bg-clip-text text-4xl sm:text-5xl lg:text-6xl font-bold">20+</h3>
                         <p className="text-gray-600 text-sm md:text-base">Happy Clients</p>
                     </div>
                     <div className="flex flex-col items-center justify-center">

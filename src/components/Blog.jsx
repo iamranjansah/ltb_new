@@ -5,6 +5,7 @@ import { Link } from "react-router-dom";
 
 // import blog JSON
 import blogPost from "../data/blogPosts.json";
+import CalendlyButton from "@/components/CalendlyButton.jsx";
 
 const Blog = () => {
     // Convert single blog JSON into an array (so you can expand later)
@@ -58,13 +59,7 @@ const Blog = () => {
                         <br />
                         Schedule Free Call Today !!
                     </h3>
-                    <button
-                        className="rounded-full px-6 py-3 bg-gradient-to-tr from-purple-500 to-purple-300 text-white text-lg hover:cursor-pointer"
-                        onClick={() => window.open('https://calendly.com/letsteamb/quick-chat', '_blank')}
-                    >
-                        Book Now
-                        <FontAwesomeIcon icon={faLocationArrow} className="ml-2" />
-                    </button>
+                    <CalendlyButton />
                 </div>
             </div>
         </div>

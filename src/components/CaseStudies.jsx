@@ -4,6 +4,7 @@ import { faAngleRight, faLocationArrow } from '@fortawesome/free-solid-svg-icons
 import { ChevronLeft, ChevronRight } from 'lucide-react';
 import {topProjects} from "../data/topProjects.json"
 import {useNavigate} from "react-router-dom";
+import CalendlyButton from "@/components/CalendlyButton.jsx";
 
 // OPTIONAL: A simple custom hook to add swipe functionality
 const useSwipe = (onSwipeLeft, onSwipeRight, sensitivity = 50) => {
@@ -141,10 +142,7 @@ const CaseStudies = () => {
                 <h3 className="text-2xl sm:text-3xl md:text-4xl font-semibold">
                     Let’s Grow Together<br />Schedule Free Call Today !!
                 </h3>
-                <button onClick={() => window.open('https://calendly.com/letsteamb/quick-chat', '_blank')} className="rounded-full px-6 py-3 bg-gradient-to-tr from-purple-500 to-purple-300 text-white text-lg hover:cursor-pointer">
-                    Book Now
-                    <FontAwesomeIcon icon={faLocationArrow} className="ml-2" />
-                </button>
+                <CalendlyButton />
             </div>
         </div>
     );

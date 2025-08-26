@@ -20,6 +20,18 @@ const reviews = [
         rating: 5,
         customerReview: "They delivered a clean, professional logo that perfectly communicates the trust and expertise our brand stands for.",
     },
+    {
+        id: 4,
+        author: "Infinity",
+        rating: 5,
+        customerReview: "The posters were creative and on-brand, and the ad campaigns brought us real engagement. Fantastic execution!",
+    },
+    {
+        id: 5,
+        author: "Shri Kuber Jewellers",
+        rating: 5,
+        customerReview: "They designed a beautiful website for our store that truly reflects our brand. Our customers love the new look!",
+    },
 ];
 
 const TestimonialSection = () => {
@@ -34,25 +46,32 @@ const TestimonialSection = () => {
                 </p>
             </div>
 
-            <div className="grid gap-8 grid-cols-1 md:grid-cols-2 lg:grid-cols-3 max-w-7xl mx-auto">
-                {reviews.map((review) => (
-                    <div
-                        key={review.id}
-                        className="bg-white/10 backdrop-blur-md rounded-3xl p-6 shadow-lg hover:shadow-2xl transition-shadow duration-300 text-center"
-                    >
-                        <h4 className="text-white font-semibold mb-2">{review.author}</h4>
-                        <div className="flex justify-center mb-4">
-                            {Array.from({ length: 5 }, (_, i) => (
-                                <FaStar
-                                    key={i}
-                                    size={20}
-                                    className={i < review.rating ? "text-yellow-400" : "text-white/40"}
-                                />
-                            ))}
+            {/* Scrollable container */}
+            <div className="overflow-x-auto scrollbar-hide py-5">
+                <div className="flex gap-6 snap-x snap-mandatory">
+                    {reviews.map((review) => (
+                        <div
+                            key={review.id}
+                            className="w-[300px] sm:w-[350px] lg:w-[380px] bg-white/10 backdrop-blur-md rounded-3xl p-6 shadow-lg hover:shadow-2xl transition-shadow duration-300 snap-center flex-shrink-0 text-center"
+                        >
+                            <h4 className="text-white font-semibold mb-2">
+                                {review.author}
+                            </h4>
+                            <div className="flex justify-center mb-4">
+                                {Array.from({ length: 5 }, (_, i) => (
+                                    <FaStar
+                                        key={i}
+                                        size={20}
+                                        className={i < review.rating ? "text-yellow-400" : "text-white/40"}
+                                    />
+                                ))}
+                            </div>
+                            <p className="text-white/80 text-sm">
+                                {review.customerReview}
+                            </p>
                         </div>
-                        <p className="text-white/80 text-sm">{review.customerReview}</p>
-                    </div>
-                ))}
+                    ))}
+                </div>
             </div>
         </section>
     );

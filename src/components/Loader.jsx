@@ -41,7 +41,7 @@ const Loader = () => {
             </div>
 
             {/* Logo Section */}
-            <div className="mb-16 text-center logo-section">
+            <div className="text-center logo-section">
                 <div className="mb-4 animate-bounce">
                     <img
                         src="/logo(blue).png"
@@ -52,7 +52,7 @@ const Loader = () => {
             </div>
 
             {/* Loading Text */}
-            <div className="mt-8 text-center loading-text-container">
+            <div className="sm:mt-8 text-center loading-text-container">
                 <div className="flex items-center justify-center space-x-2 loading-text-content">
                     <span className="text-gray-600 text-sm font-medium loading-text">Preparing your digital experience</span>
                     <div className="flex space-x-1 loading-dots">

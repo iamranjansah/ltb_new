@@ -22,10 +22,11 @@ const AboutUsSection = () => {
                                 Our Journey, Vision, And Values
                             </h1>
                             <p className="text-sm sm:text-base lg:text-lg text-gray-700 w-full md:w-[90%] lg:w-[80%]">
-                                Tired of managing multiple agencies? We provide a seamless, all-in-one solution for web design, marketing, and content so you can focus on your business.
-                                <br />
-                                Our integrated team works in sync to deliver cohesive strategies and powerful results.
-                                Let's streamline your path to success, together
+                                Managing multiple agencies can be overwhelming. We provide an all-in-one solution for web design, marketing, and content, so you can focus on growing your business.
+
+                                Our integrated team works seamlessly to deliver cohesive strategies and measurable results. We streamline processes, reduce complexity, and ensure your brand stays ahead of the competition.
+
+                                Innovation and efficiency drive everything we do. From ideas to execution, our goal is to create lasting impact and tangible growth for your business.
                             </p>
                         </div>
                     </div>
@@ -40,7 +41,7 @@ const AboutUsSection = () => {
                 {/* Image Section */}
                 <div className="relative w-full lg:w-1/3">
                     <div className="lg:aspect-[8/9] w-full rounded-4xl shadow-lg shadow-purple-300 overflow-hidden">
-                        <img src="demo1.jpg" alt="about-us-img" className="object-cover w-full h-full" />
+                        <img src="about-section.jpg" alt="about-us-img" className="object-cover w-full h-full" />
                     </div>
 
 
