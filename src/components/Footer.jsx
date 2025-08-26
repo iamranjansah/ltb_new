@@ -91,9 +91,9 @@ const Footer = () => {
                     &copy; Let'sTeamB. Copyright 2025 All Rights Reserved
                 </p>
                 <div className="flex items-end justify-center gap-6 sm:gap-8">
-                    <a href="/privacy-policy" className="text-sm hover:text-white transition-colors">Privacy Policy</a>
-                    <a href="/terms-and-conditions" className="text-sm hover:text-white transition-colors">Terms Of Use</a>
-                    <a href="/sitemap.xml" className="text-sm hover:text-white transition-colors">Site Map</a>
+                    <Link to="/privacy-policy" className="text-sm hover:text-white transition-colors">Privacy Policy</Link>
+                    <Link to="/terms-and-conditions" className="text-sm hover:text-white transition-colors">Terms Of Use</Link>
+                    <Link to="/sitemap.xml" className="text-sm hover:text-white transition-colors">Site Map</Link>
                 </div>
             </div>
         </footer>
