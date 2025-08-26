@@ -7,7 +7,7 @@ const HeroSection = () => {
     return (
         <>
             <div className="flex flex-col items-center justify-center w-full">
-                <div className="flex flex-col items-center justify-start font-poppins bg-gradient-to-b from-[#101a4b] to-purple-400 pt-4 px-4 sm:px-8 md:px-16 lg:px-28 pb-28 md:pb-40 h-auto lg:h-[90vh] curved-bottom relative w-full">
+                <div className="flex flex-col items-center justify-start font-poppins bg-gradient-to-b from-[#101a4b] to-purple-400 pt-4 px-4 sm:px-8 md:px-16 lg:px-28 pb-32 md:pb-48 lg:pb-40 h-auto lg:h-[90vh] curved-bottom relative w-full">
 
                     {/* Header */}
                     <Header />
@@ -15,13 +15,14 @@ const HeroSection = () => {
                     {/* Hero Section Content */}
                     <div className="flex flex-col items-center justify-center gap-6 mt-10 sm:mt-0 sm:gap-8 w-full">
                         <div className="flex flex-col items-center justify-center text-white gap-4 w-full">
-                            <div className="flex items-start gap-2 w-full sm:w-[90%] md:w-[80%] lg:w-[75%] relative text-[1.6rem] xs:text-[2rem] md:text-[3rem] lg:text-[4rem]">
-                                <FontAwesomeIcon icon={faAngleRight} className="absolute text-[#B589D6] rotate-25 -top-6 sm:-top-4 left-0 md:-left-5 lg:left-0" />
+                            {/* --- MODIFIED: Added xl styles for font size and width --- */}
+                            <div className="flex items-start gap-2 w-full sm:w-[90%] md:w-[95%] lg:[70%] relative text-[1.6rem] xs:text-[2rem] md:text-[3rem] lg:text-[4rem]">
+                                <FontAwesomeIcon icon={faAngleRight} className="absolute text-[#B589D6] rotate-25 -top-6 sm:-top-4 left-0 lg:left-5" />
                                 <h1 className="font-lato text-center leading-tight md:leading-[3.5rem] lg:leading-[4.5rem]">
                                     Ready to Build Your Complete Digital Presence?
                                 </h1>
                             </div>
-                            <p className="text-[0.9rem] sm:text-base text-center">
+                            <p className="text-[0.8rem] sm:text-[0.9rem] sm:text-base text-center">
                                 Get websites, SEO, Ads, Graphics & Videos that actually drive business growth.
                             </p>
                             <p className="text-xs sm:text-sm text-gray-300 mt-3 flex items-center justify-center gap-2">
@@ -46,6 +47,7 @@ const HeroSection = () => {
                     </div>
                 </div>
 
+                {/* Video Box */}
                 <div className="relative w-full max-w-xs sm:max-w-lg md:max-w-2xl lg:max-w-none lg:w-fit mx-auto mt-[-6rem] sm:mt-[-8rem] lg:mt-[-10rem] mb-8 sm:mb-12 lg:mb-[5rem] z-30">
                     {/* Responsive background layers */}
                     <div className="absolute left-1/2 top-6 sm:top-8 md:top-10 -translate-x-1/2 w-[90%] sm:w-[95%] lg:w-[700px] h-[180px] sm:h-[280px] md:h-[350px] lg:h-[410px] rounded-2xl bg-purple-200 z-10 blur-[0.08rem] shadow-md"></div>
