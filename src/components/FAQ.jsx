@@ -13,9 +13,9 @@ const Faq = () => {
                 "The timeline depends on the service. SEO typically takes 3–6 months for noticeable ranking improvements. Paid ads like Google or Meta Ads can start delivering leads in just a few days. Social media and content marketing usually show engagement growth within 1–3 months.",
         },
         {
-            question: "Why should I choose Let's Team B as my digital marketing agency?",
+            question: "Why should I choose Let's TeamB as my digital marketing agency?",
             answer:
-                "Let’s Team B is more than just an agency — we’re your growth partner. We blend creativity with data-driven strategies, focus on ROI, and offer complete transparency through performance reports. Plus, our services are tailored to startups, local businesses, and growing brands.",
+                "Let’s TeamB is more than just an agency — we’re your growth partner. We blend creativity with data-driven strategies, focus on ROI, and offer complete transparency through performance reports. Plus, our services are tailored to startups, local businesses, and growing brands.",
         },
         {
             question: "Do you offer website design and development services?",

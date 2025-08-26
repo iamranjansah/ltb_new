@@ -74,7 +74,6 @@ const Homepage = () => {
             <CaseStudies />
             <ClientSatisfaction />
             <TestimonialSection />
-            <Blog />
             <FAQ />
             <Footer />
         </div>

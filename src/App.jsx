@@ -11,6 +11,7 @@ import LandingPage from "./pages/LandingPage.jsx";
 import PrivacyPolicyPage from "@/pages/PrivacyPolicy.jsx";
 import TermsAndConditionsPage from "@/pages/TermsAndConditionsPage.jsx";
 import {FloatingWhatsApp} from 'react-floating-whatsapp';
+import NotFoundPage from "@/pages/NotFoundPage.jsx";
 
 const App = () => {
     return (
@@ -19,26 +20,29 @@ const App = () => {
                 <ScrollToTop />
                 <PopupForm />
 
-                {/* WhatsApp Floating Button */}
-                <FloatingWhatsApp
-                    phoneNumber="+918371838860"
-                    accountName="Let's TeamB"
-                    allowEsc
-                    allowClickAway
-                    notification
-                    notificationDelay={5}
-                    chatMessage="Hello! I am interested in your services."
-                    avatar="/logo-icon.jpg"
-                />
+                {/* Show WhatsApp button on all pages EXCEPT Landing Page */}
+                {location.pathname !== "/join-us" && (
+                    <FloatingWhatsApp
+                        phoneNumber="+918371838860"
+                        accountName="Let's TeamB"
+                        allowEsc
+                        allowClickAway
+                        notification
+                        notificationDelay={5}
+                        chatMessage="Hello! I am interested in your services."
+                        avatar="/lets-teamb-logo.jpg"
+                    />
+                )}
 
                 <Routes>
                     <Route path="/" element={<Homepage />} />
                     <Route path="/about" element={<AboutUs />} />
                     <Route path="/portfolio" element={<PortfolioPage />} />
-                    <Route path="/blog/:slug" element={<BlogPage />} />
                     <Route path="/privacy-policy" element={<PrivacyPolicyPage />} />
                     <Route path="/terms-and-conditions" element={<TermsAndConditionsPage />} />
                     <Route path="/join-us" element={<LandingPage />} />
+
+                    <Route path="*" element={<NotFoundPage />} />
                 </Routes>
             </Router>
         </PopupProvider>

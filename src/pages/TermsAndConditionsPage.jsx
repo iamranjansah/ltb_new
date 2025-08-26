@@ -31,7 +31,7 @@ const TermsAndConditionsPage = () => {
                 <div className="w-full bg-white px-6 sm:px-10 lg:px-28 py-24">
                     <div className="max-w-4xl mx-auto text-gray-700">
                         <p className="text-lg mb-8">
-                            Please read these Terms and Conditions ("Terms", "Terms and Conditions") carefully before using our website (the "Service") operated by Let's Team B ("us", "we", or "our"). Your access to and use of the Service is conditioned upon your acceptance of and compliance with these Terms.
+                            Please read these Terms and Conditions ("Terms", "Terms and Conditions") carefully before using our website (the "Service") operated by Let's TeamB ("us", "we", or "our"). Your access to and use of the Service is conditioned upon your acceptance of and compliance with these Terms.
                         </p>
 
                         <div className="space-y-10">
@@ -48,7 +48,7 @@ const TermsAndConditionsPage = () => {
                             <div>
                                 <h3 className="text-2xl font-bold text-[#101a4b] mb-4">2. Intellectual Property</h3>
                                 <p>
-                                    The Service and its original content, including but not limited to text, graphics, logos, images, and any software used on the site, is the property of Let's Team B or its suppliers and protected by copyright and other intellectual property laws. Our case studies and portfolio items are showcased for informational purposes and are the intellectual property of our respective clients, used with their permission. You agree not to reproduce, duplicate, copy, sell, resell or exploit any portion of the Service without express written permission from us.
+                                    The Service and its original content, including but not limited to text, graphics, logos, images, and any software used on the site, is the property of Let's TeamB or its suppliers and protected by copyright and other intellectual property laws. Our case studies and portfolio items are showcased for informational purposes and are the intellectual property of our respective clients, used with their permission. You agree not to reproduce, duplicate, copy, sell, resell or exploit any portion of the Service without express written permission from us.
                                 </p>
                             </div>
 
@@ -90,7 +90,7 @@ const TermsAndConditionsPage = () => {
                             <div>
                                 <h3 className="text-2xl font-bold text-[#101a4b] mb-4">6. Limitation of Liability</h3>
                                 <p>
-                                    In no event shall Let's Team B, nor its directors, employees, partners, or agents, be liable for any indirect, incidental, special, consequential or punitive damages, including loss of profits or data, resulting from your access to or use of the Service.
+                                    In no event shall Let's TeamB, nor its directors, employees, partners, or agents, be liable for any indirect, incidental, special, consequential or punitive damages, including loss of profits or data, resulting from your access to or use of the Service.
                                 </p>
                             </div>
 

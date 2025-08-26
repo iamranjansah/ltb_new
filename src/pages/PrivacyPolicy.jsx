@@ -34,7 +34,7 @@ const PrivacyPolicyPage = () => {
                         <div className="mb-12">
                             <h2 className="text-3xl font-bold font-lato text-[#101a4b] mb-4">Introduction</h2>
                             <p className="text-lg leading-relaxed">
-                                At Let's Team B, your privacy is our priority. We are a digital marketing agency offering services including Web Development, SEO, Video Editing, Graphic Designing, and Meta & Google Ads. This Privacy Policy explains how we collect, use, disclose, and protect your information when you interact with our website or our services.
+                                At Let's TeamB, your privacy is our priority. We are a digital marketing agency offering services including Web Development, SEO, Video Editing, Graphic Designing, and Meta & Google Ads. This Privacy Policy explains how we collect, use, disclose, and protect your information when you interact with our website or our services.
                             </p>
                         </div>
 
