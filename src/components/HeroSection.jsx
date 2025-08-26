@@ -34,17 +34,12 @@ const HeroSection = () => {
 
                         <div className="flex flex-col md:flex-row items-center justify-center gap-4 sm:gap-6 md:gap-10">
                             <CalendlyButton />
-                            {/*<button*/}
-                            {/*    className="rounded-full px-6 py-3 bg-gradient-to-tr from-purple-500 to-purple-300 text-white text-sm sm:text-base md:text-lg shadow-md hover:opacity-90 transition-all duration-300 hover:cursor-pointer"*/}
-                            {/*    onClick={() => window.open('https://calendly.com/letsteamb/quick-chat', '_blank')}*/}
-                            {/*>*/}
-                            {/*    Free Consultation*/}
-                            {/*    <FontAwesomeIcon icon={faLocationArrow} className="ml-2" />*/}
-                            {/*</button>*/}
-                            <Link to="/about" className="text-white text-base sm:text-lg md:text-xl transition-all hover:underline underline-offset-8">
-                                See Our Work
+                            <a href="https://drive.google.com/file/d/1CdZH0ACV2eDdKxxNHqRLNP_n3AdBDIdd/view?usp=sharing"
+                               target="_blank"
+                               className="text-white text-base sm:text-lg md:text-xl transition-all hover:underline underline-offset-8">
+                                Download Brochure
                                 <FontAwesomeIcon icon={faCircleArrowDown} className="ml-2 transform animate-bounce transition-transform duration-300" />
-                            </Link>
+                            </a>
                         </div>
                     </div>
                 </div>
@@ -59,7 +54,7 @@ const HeroSection = () => {
                     {/* Responsive video container */}
                     <div className="relative w-full lg:w-[800px] h-[180px] sm:h-[280px] md:h-[350px] lg:h-[400px] rounded-2xl border-4 lg:border-[10px] border-purple-600 z-50 flex items-center justify-center shadow-2xl overflow-hidden">
                         <iframe
-                            src="https://www.youtube.com/embed/vB2LCDN4Hag?autoplay=0&mute=0&loop=0&playlist=vB2LCDN4Hag&controls=0&modestbranding=1&showinfo=0"
+                            src="https://www.youtube.com/embed/vB2LCDN4Hag?autoplay=1&mute=1&loop=1&playlist=vB2LCDN4Hag&controls=1&modestbranding=0&showinfo=0"
                             title="YouTube video"
                             allow="autoplay; encrypted-media"
                             allowFullScreen

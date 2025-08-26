@@ -29,7 +29,7 @@ const App = () => {
                         allowClickAway
                         notification
                         notificationDelay={5}
-                        chatMessage="Hello! I am interested in your services."
+                        chatMessage="Hello! Let’s connect to discuss your project."
                         avatar="/lets-teamb-logo.jpg"
                     />
                 )}
