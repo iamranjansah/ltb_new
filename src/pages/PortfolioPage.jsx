@@ -198,7 +198,7 @@ const PortfolioPage = () => {
                             <button className="inline-block px-8 py-3 bg-gradient-to-r from-[#101a4b] to-purple-600 text-white rounded-lg font-medium hover:shadow-lg transition-all duration-300 hover:cursor-pointer" onClick={() => openPopup(null)}>
                                 Get Started Today
                             </button>
-                            <button className="inline-block px-8 py-3 border-2 border-gray-300 text-gray-700 rounded-lg font-medium hover:border-purple-400 hover:text-purple-600 transition-all duration-300 hover:cursor-pointer">
+                            <button className="inline-block px-8 py-3 border-2 border-gray-300 text-gray-700 rounded-lg font-medium hover:border-purple-400 hover:text-purple-600 transition-all duration-300 hover:cursor-pointer" onClick={() => window.open("https://drive.google.com/file/d/1CdZH0ACV2eDdKxxNHqRLNP_n3AdBDIdd/view?usp=sharing","_blank","noopener,noreferrer")}>
                                 Download Brochure
                             </button>
                         </div>
