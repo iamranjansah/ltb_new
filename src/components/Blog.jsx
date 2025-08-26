@@ -53,7 +53,7 @@ const Blog = () => {
 
                 {/* CTA */}
                 <div className="flex flex-col items-center justify-center bg-gradient-to-b from-[#101a4b] to-purple-400 w-full py-12 text-center text-white gap-6 px-4">
-                    <h3 className="text-3xl md:text-4xl font-semibold">
+                    <h3 className="text-2xl sm:text-3xl md:text-4xl font-semibold">
                         Let’s Grow Together
                         <br />
                         Schedule Free Call Today !!

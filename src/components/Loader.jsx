@@ -5,16 +5,6 @@ const Loader = () => {
     const [progress, setProgress] = useState(0);
     const [isVisible, setIsVisible] = useState(true);
 
-    // Sample portfolio images - replace with your actual portfolio images
-    const portfolioImages = [
-        "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=400&h=300&fit=crop",
-        "https://images.unsplash.com/photo-1551650975-87deedd944c3?w=400&h=300&fit=crop",
-        "https://images.unsplash.com/photo-1554774853-719586f82d77?w=400&h=300&fit=crop",
-        "https://images.unsplash.com/photo-1557804506-669a67965ba0?w=400&h=300&fit=crop",
-        "https://images.unsplash.com/photo-1558655146-9f40138edfeb?w=400&h=300&fit=crop",
-        "https://images.unsplash.com/photo-1611224923853-80b023f02d71?w=400&h=300&fit=crop"
-    ];
-
     useEffect(() => {
         const timer = setInterval(() => {
             setProgress(prev => {
@@ -54,7 +44,7 @@ const Loader = () => {
             <div className="mb-16 text-center logo-section">
                 <div className="mb-4 animate-bounce">
                     <img
-                        src="/logo%20(blue).png"
+                        src="/logo(blue).png"
                         alt="Digital Agency Logo"
                         className="w-56 mx-auto object-contain logo-image filter drop-shadow-lg"
                     />

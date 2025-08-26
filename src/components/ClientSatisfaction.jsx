@@ -39,7 +39,7 @@ const ClientSatisfaction = () => {
                     {/* Text Section - FIX: Added min-w-0 for robustness */}
                     <div className="flex flex-col items-start justify-start gap-5 w-full lg:w-1/2 mt-8 lg:mt-0 min-w-0">
                         <div className="text-center px-6 py-1.5 bg-purple-200 text-purple-800 rounded-full font-lato text-sm">
-                            Customer Satisfaction
+                            Client Satisfaction
                         </div>
                         <h1 className="font-lato text-3xl md:text-4xl lg:text-[2.8rem] leading-tight font-semibold text-[#101a4b]">
                             <FontAwesomeIcon icon={faAngleRight} className="text-[#B589D6] mr-1" />
@@ -69,7 +69,7 @@ const ClientSatisfaction = () => {
                 {/* Stats Section: 2x2 grid on mobile, 4 columns on medium+ screens */}
                 <div className="grid grid-cols-2 md:grid-cols-4 gap-x-4 gap-y-8 justify-between w-full text-center">
                     <div className="flex flex-col items-center justify-center">
-                        <h3 className="bg-gradient-to-b from-purple-500 to-purple-300 inline-block text-transparent bg-clip-text text-4xl sm:text-5xl lg:text-6xl font-bold">32K</h3>
+                        <h3 className="bg-gradient-to-b from-purple-500 to-purple-300 inline-block text-transparent bg-clip-text text-4xl sm:text-5xl lg:text-6xl font-bold">50+</h3>
                         <p className="text-gray-600 text-sm md:text-base">Realized Projects</p>
                     </div>
                     <div className="flex flex-col items-center justify-center">
@@ -77,8 +77,8 @@ const ClientSatisfaction = () => {
                         <p className="text-gray-600 text-sm md:text-base">Client Satisfaction</p>
                     </div>
                     <div className="flex flex-col items-center justify-center">
-                        <h3 className="bg-gradient-to-b from-purple-500 to-purple-300 inline-block text-transparent bg-clip-text text-4xl sm:text-5xl lg:text-6xl font-bold">1.5K+</h3>
-                        <p className="text-gray-600 text-sm md:text-base">Happy Customers</p>
+                        <h3 className="bg-gradient-to-b from-purple-500 to-purple-300 inline-block text-transparent bg-clip-text text-4xl sm:text-5xl lg:text-6xl font-bold">20K+</h3>
+                        <p className="text-gray-600 text-sm md:text-base">Happy Clients</p>
                     </div>
                     <div className="flex flex-col items-center justify-center">
                         <h3 className="bg-gradient-to-b from-purple-500 to-purple-300 inline-block text-transparent bg-clip-text text-4xl sm:text-5xl lg:text-6xl font-bold">24/7</h3>

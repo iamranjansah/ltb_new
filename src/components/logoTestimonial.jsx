@@ -16,25 +16,26 @@ const LogoTestimonial = () => {
             <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 {/* Auto-scrolling Logo Container */}
                 <div className="relative w-full overflow-hidden">
-                    {/* Fade edges */}
-                    <div className="absolute left-0 top-0 bottom-0 w-20 bg-gradient-to-r from-gray-50 to-transparent z-10 pointer-events-none"></div>
-                    <div className="absolute right-0 top-0 bottom-0 w-20 bg-gradient-to-l from-gray-50 to-transparent z-10 pointer-events-none"></div>
+                    {/* === MODIFIED: Slightly smaller fades on mobile === */}
+                    <div className="absolute left-0 top-0 bottom-0 w-10 sm:w-20 bg-gradient-to-r from-gray-50 to-transparent z-10 pointer-events-none"></div>
+                    <div className="absolute right-0 top-0 bottom-0 w-10 sm:w-20 bg-gradient-to-l from-gray-50 to-transparent z-10 pointer-events-none"></div>
 
                     {/* Scrolling container */}
                     <div
-                        className="flex items-center space-x-16"
+                        // === MODIFIED: Tighter spacing on mobile ===
+                        className="flex items-center space-x-4 sm:space-x-16"
                         style={{
                             width: 'fit-content',
                             animation: 'logoScroll 30s linear infinite',
                         }}
-                        onMouseEnter={(e) => e.target.style.animationPlayState = 'paused'}
-                        onMouseLeave={(e) => e.target.style.animationPlayState = 'running'}
+                        onMouseEnter={(e) => { e.currentTarget.style.animationPlayState = 'paused'; }}
+                        onMouseLeave={(e) => { e.currentTarget.style.animationPlayState = 'running'; }}
                     >
                         {duplicatedLogos.map((logo, index) => (
                             <div
                                 key={`${logo.brandName}-${index}`}
-                                className="group relative flex items-center justify-center flex-shrink-0"
-                                style={{ minWidth: '180px' }}
+                                // === MODIFIED: Larger min-width for logos on mobile ===
+                                className="group relative flex items-center justify-center flex-shrink-0 min-w-[140px] sm:min-w-[180px]"
                             >
                                 {/* Logo container */}
                                 <div className="relative p-6 w-full h-20 flex items-center justify-center">
@@ -42,7 +43,8 @@ const LogoTestimonial = () => {
                                         src={logo.url}
                                         alt={logo.altText}
                                         className="
-                                            max-h-14 max-w-[140px] w-full h-auto
+                                            // === MODIFIED: Larger max-height for images on mobile ===
+                                            max-h-14 max-w-[130px] sm:max-w-[140px] w-full h-auto
                                             object-contain
                                             filter grayscale opacity-50
                                             transition-all duration-400 ease-out

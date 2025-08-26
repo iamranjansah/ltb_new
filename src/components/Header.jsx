@@ -21,6 +21,7 @@ const Header = () => {
                 {/* Desktop Menu */}
                 <div className="hidden md:flex items-center justify-center gap-10 text-base">
                     <a href="/">Home</a>
+                    <a href="/#services">Services</a>
                     <a href="/portfolio">Projects</a>
                     <a href="/about">About</a>
                 </div>
@@ -48,12 +49,13 @@ const Header = () => {
             {/* Mobile Menu */}
             {menuOpen && (
                 <div className="md:hidden absolute top-[100%] left-0 w-full bg-[#1d2158] text-white flex flex-col items-center py-6 gap-6 shadow-lg z-40 animate-slide-down">
-                    <a href="#" onClick={() => setMenuOpen(false)}>Projects</a>
-                    <a href="#" onClick={() => setMenuOpen(false)}>Services</a>
-                    <a href="#" onClick={() => setMenuOpen(false)}>About</a>
+                    {/*<a href="/" onClick={() => setMenuOpen(false)}>Home</a>*/}
+                    <a href="/#services" onClick={() => setMenuOpen(false)}>Services</a>
+                    <a href="/portfolio" onClick={() => setMenuOpen(false)}>Projects</a>
+                    <a href="/about" onClick={() => setMenuOpen(false)}>About</a>
                     <button
                         className="mt-4 rounded-full px-6 py-2 text-white bg-purple-600 hover:bg-purple-700"
-                        onClick={openPopup}
+                        onClick={() => openPopup(null)}
                     >
                         Let's talk ↗
                     </button>
