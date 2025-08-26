@@ -54,8 +54,7 @@ const HeroSection = () => {
                     {/* Responsive video container */}
                     <div className="relative w-full lg:w-[800px] h-[180px] sm:h-[280px] md:h-[350px] lg:h-[400px] rounded-2xl border-4 lg:border-[10px] border-purple-600 z-50 flex items-center justify-center shadow-2xl overflow-hidden">
                         <iframe
-                            src="https://www.youtube.com/embed/vB2LCDN4Hag?autoplay=1&mute=1&loop=1&playlist=vB2LCDN4Hag&controls=1&modestbranding=0&showinfo=0"
-                            title="YouTube video"
+                            src="https://www.youtube.com/embed/vB2LCDN4Hag?autoplay=1&mute=1&loop=1&playlist=vB2LCDN4Hag&controls=1&modestbranding=1&rel=0"
                             allow="autoplay; encrypted-media"
                             allowFullScreen
                             className="w-full h-full"
