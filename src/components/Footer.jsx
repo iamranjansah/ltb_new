@@ -27,11 +27,11 @@ const Footer = () => {
                         <div className="flex flex-col items-start justify-center w-full md:w-1/2 gap-4">
                             <h3 className="text-xl font-semibold mb-2">Services</h3>
                             <div className="flex flex-col items-start justify-center gap-2 text-white/80">
-                                <a href="#" className="hover:text-purple-200 transition-colors">Web Development</a>
-                                <a href="#" className="hover:text-purple-200 transition-colors">Google and Meta Ads</a>
-                                <a href="#" className="hover:text-purple-200 transition-colors">Video and Reels Editing</a>
-                                <a href="#" className="hover:text-purple-200 transition-colors">Graphic Designing</a>
-                                <a href="#" className="hover:text-purple-200 transition-colors">SEO Optimization</a>
+                                <a href="/#services" className="hover:text-purple-200 transition-colors">Web Development</a>
+                                <a href="/#services" className="hover:text-purple-200 transition-colors">Google and Meta Ads</a>
+                                <a href="/#services" className="hover:text-purple-200 transition-colors">Video and Reels Editing</a>
+                                <a href="/#services" className="hover:text-purple-200 transition-colors">Graphic Designing</a>
+                                <a href="/#services" className="hover:text-purple-200 transition-colors">SEO Optimization</a>
                             </div>
                         </div>
 
@@ -66,8 +66,8 @@ const Footer = () => {
                         </p>
                     </div>
                     <div className="flex items-end justify-center gap-6 sm:gap-8">
-                        <a href="#" className="text-sm hover:text-white transition-colors">Privacy Policy</a>
-                        <a href="#" className="text-sm hover:text-white transition-colors">Terms Of Use</a>
+                        <a href="/privacy-policy" className="text-sm hover:text-white transition-colors">Privacy Policy</a>
+                        <a href="/terms-and-conditions" className="text-sm hover:text-white transition-colors">Terms Of Use</a>
                     </div>
                 </div>
 
