@@ -30,12 +30,8 @@ const CaseStudies = () => {
 
     const [currentSlide, setCurrentSlide] = useState(1);
     const [dimensions, setDimensions] = useState({ cardWidthRem: 30, gapRem: 5 });
-    const [selectedCategory, setSelectedCategory] = useState("All");
-    const categories = ["All", "Video Editing", "Graphic Designing", "Web"];
 
-    const projects = selectedCategory === "All"
-        ? topProjects
-        : topProjects.filter(p => p.category === selectedCategory);
+    const projects = topProjects;
 
     useEffect(() => {
         const handleResize = () => {
@@ -86,20 +82,6 @@ const CaseStudies = () => {
                             <FontAwesomeIcon icon={faAngleRight} className="text-[#B589D6] mr-1" />
                             Our Client Projects
                         </h1>
-                        <div className="flex flex-wrap justify-center md:justify-start gap-3 mt-4">
-                            {categories.map((cat) => (
-                                <button
-                                    key={cat}
-                                    className={`px-4 py-2 rounded-full text-sm font-medium border ${ selectedCategory === cat ? 'bg-purple-500 text-white border-purple-500' : 'text-purple-600 border-purple-300 hover:bg-purple-100' } transition-all`}
-                                    onClick={() => {
-                                        setSelectedCategory(cat);
-                                        setCurrentSlide(0);
-                                    }}
-                                >
-                                    {cat}
-                                </button>
-                            ))}
-                        </div>
                     </div>
 
                     <div className="flex-shrink-0 flex items-center gap-2">

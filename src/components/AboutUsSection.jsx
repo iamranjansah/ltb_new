@@ -1,6 +1,8 @@
 import React from 'react'
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faAngleRight, faLocationArrow, faStar } from "@fortawesome/free-solid-svg-icons";
+import {Link} from "react-router-dom"
+
 
 const AboutUsSection = () => {
     return (
@@ -29,10 +31,10 @@ const AboutUsSection = () => {
                     </div>
 
                     {/* Button */}
-                    <a href="/about" className="text-purple-600 font-semibold mt-4 group transition-all text-lg hover:underline underline-offset-8">
+                    <Link to="/about" className="text-purple-600 font-semibold mt-4 group transition-all text-lg hover:underline underline-offset-8">
                         Know More
                         <FontAwesomeIcon icon={faLocationArrow} className="ml-2 transform group-hover:rotate-45 transition-transform duration-300" />
-                    </a>
+                    </Link>
                 </div>
 
                 {/* Image Section */}

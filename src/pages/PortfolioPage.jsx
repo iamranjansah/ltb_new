@@ -5,6 +5,7 @@ import { Eye, ExternalLink, Calendar, User, Tag, ArrowRight } from "lucide-react
 
 import {projects} from "../data/projectsData.json"
 import {usePopup} from "../context/PopupContext.jsx";
+import LogoTestimonial from "@/components/logoTestimonial.jsx";
 const categories = ["All", "Web", "Video Editing", "Graphic Designing"];
 
 const PortfolioPage = () => {
@@ -171,6 +172,16 @@ const PortfolioPage = () => {
                                 </div>
                             </div>
                         ))}
+                    </div>
+                </div>
+
+                {/* Logo Section */}
+                <div className="w-full bg-white px-6 sm:px-10 lg:px-20 py-16">
+                    <div className="max-w-7xl mx-auto text-center">
+                        <h2 className="text-2xl sm:text-3xl font-lato font-bold text-[#101a4b] mb-10">
+                            Trusted By Leading Brands
+                        </h2>
+                        <LogoTestimonial />
                     </div>
                 </div>
 

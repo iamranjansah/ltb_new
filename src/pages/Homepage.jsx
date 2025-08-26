@@ -10,6 +10,7 @@ import Loader from "../components/Loader.jsx";
 import LogoTestimonial from "../components/logoTestimonial.jsx";
 import { useEffect, useState } from "react";
 import { useLocation } from "react-router-dom";
+import TestimonialSection from "@/components/TestimonialSection.jsx";
 
 const Homepage = () => {
     const location = useLocation();
@@ -72,6 +73,7 @@ const Homepage = () => {
             <ServicesSection />
             <CaseStudies />
             <ClientSatisfaction />
+            <TestimonialSection />
             <Blog />
             <FAQ />
             <Footer />

@@ -49,21 +49,6 @@ const Loader = () => {
                         className="w-56 mx-auto object-contain logo-image filter drop-shadow-lg"
                     />
                 </div>
-                <p className="text-gray-500 text-base tracking-wide tagline">Creative Solutions & Innovation</p>
-            </div>
-
-            {/* Progress Bar */}
-            <div className="w-96 max-w-sm progress-container">
-                <div className="flex justify-between items-center mb-3 progress-header">
-                    <span className="text-gray-600 text-sm font-medium progress-label">Loading Experience</span>
-                    <span className="text-gray-800 text-sm font-mono font-semibold progress-percentage">{progress}%</span>
-                </div>
-                <div className="w-full h-2 bg-gray-200 rounded-full overflow-hidden shadow-inner progress-bar-bg">
-                    <div
-                        className="h-full bg-gradient-to-r from-blue-500 via-purple-600 to-pink-500 transition-all duration-200 ease-out rounded-full progress-bar-fill"
-                        style={{ width: `${progress}%` }}
-                    />
-                </div>
             </div>
 
             {/* Loading Text */}

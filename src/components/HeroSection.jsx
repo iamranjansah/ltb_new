@@ -2,6 +2,7 @@ import React from 'react';
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faAngleRight, faCircleArrowDown, faLocationArrow } from "@fortawesome/free-solid-svg-icons";
 import Header from "./Header.jsx";
+import {Link} from "react-router-dom"
 
 const HeroSection = () => {
     return (
@@ -38,10 +39,10 @@ const HeroSection = () => {
                                 Free Consultation
                                 <FontAwesomeIcon icon={faLocationArrow} className="ml-2" />
                             </button>
-                            <a href="/about" className="text-white text-base sm:text-lg md:text-xl transition-all hover:underline underline-offset-8">
+                            <Link to="/about" className="text-white text-base sm:text-lg md:text-xl transition-all hover:underline underline-offset-8">
                                 See Our Work
                                 <FontAwesomeIcon icon={faCircleArrowDown} className="ml-2 transform animate-bounce transition-transform duration-300" />
-                            </a>
+                            </Link>
                         </div>
                     </div>
                 </div>
