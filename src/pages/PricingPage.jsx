@@ -15,19 +15,20 @@ import {
     X,
     ChevronDown,
     ArrowRight,
+    Sparkles,
 } from "lucide-react";
 
-// Data for Pricing Page
+// --- Data updated with new MRP logic ---
+// The originalPrice (MRP) is now 25% higher than the sale price (price).
 const bundlePackages = [
     {
         name: "Starter Bundle",
         price: 14299,
-        originalPrice: 18000,
+        originalPrice: Math.round(14299 * 1.25), // 17874
         icon: <Award className="w-8 h-8 text-blue-500" />,
         badge: "Best for Small Business",
         description:
             "Perfect package for small businesses starting their digital journey.",
-        savings: "27.78% OFF",
         features: [
             "Basic Website (5 pages)",
             "4 Video Reels/Month - Professional editing",
@@ -47,11 +48,10 @@ const bundlePackages = [
     {
         name: "Professional Bundle",
         price: 22549,
-        originalPrice: 35000,
+        originalPrice: Math.round(22549 * 1.25), // 28186
         icon: <Star className="w-8 h-8 text-yellow-500" />,
         badge: "Most Popular Choice",
         description: "Complete digital solution for growing businesses.",
-        savings: "42.86% OFF",
         popular: true,
         features: [
             "Professional Website (10 pages) or E-commerce",
@@ -73,12 +73,11 @@ const bundlePackages = [
     {
         name: "Enterprise Bundle",
         price: 43999,
-        originalPrice: 70000,
+        originalPrice: Math.round(43999 * 1.25), // 54999
         icon: <Zap className="w-8 h-8 text-purple-500" />,
         badge: "Complete Solution",
         description:
             "Full-scale digital transformation for established businesses.",
-        savings: "42.86% OFF",
         features: [
             "Custom Website + Mobile App (Basic)",
             "20 Premium Video Reels/Month - Cinematic quality",
@@ -95,6 +94,7 @@ const bundlePackages = [
         notIncluded: [],
     },
 ];
+
 
 const individualServices = [
     {
@@ -184,12 +184,14 @@ const faqData = [
     },
 ];
 
-
 const PricingPage = () => {
     const [isYearly, setIsYearly] = useState(false);
     const [activeService, setActiveService] = useState(individualServices[0].name);
     const [openFaq, setOpenFaq] = useState(0);
-    const { openPopup } = usePopup(); // Assuming this hook is available via context
+    const { openPopup } = usePopup();
+
+    // This is now only used for Individual Services
+    const YEARLY_DISCOUNT_PERCENT = 20;
 
     return (
         <>
@@ -199,7 +201,7 @@ const PricingPage = () => {
                     <div className="px-6 sm:px-10 lg:px-28 py-4">
                         <Header />
                     </div>
-                    <div className="flex flex-col items-center justify-center text-center px-6 sm:px-10 lg:px-28 pb-20">
+                    <div className="flex flex-col items-center justify-center text-center px-6 sm:px-10 lg:px-28 pb-16">
                         <h1 className="uppercase font-lato text-sm sm:text-base text-white tracking-widest">OUR PRICING</h1>
                         <h2 className="text-4xl sm:text-6xl font-semibold font-lato tracking-wide leading-tight text-white mt-4 max-w-4xl">
                             Transparent Pricing for Every Goal
@@ -207,30 +209,51 @@ const PricingPage = () => {
                         <p className="text-white/90 mt-6 text-base sm:text-lg max-w-2xl">
                             Choose the perfect plan to grow your business. Simple, transparent, and designed for results. All bundles include a satisfaction guarantee.
                         </p>
+
+                        {/* Monthly/Yearly Toggle */}
                         <div className="mt-10 flex items-center justify-center gap-2 bg-white/10 p-1.5 rounded-full text-white font-medium">
-                            <button onClick={() => setIsYearly(false)} className={`px-6 py-2 rounded-full text-sm transition-colors duration-300 ${!isYearly ? 'bg-purple-500 shadow-md' : 'hover:bg-white/10'}`}>
+                            <button onClick={() => setIsYearly(false)} className={`px-6 py-2 rounded-full text-base transition-colors duration-300 ${!isYearly ? 'bg-purple-500 shadow-md' : 'hover:bg-purple-500/10'}`}>
                                 Monthly
                             </button>
-                            <button onClick={() => setIsYearly(true)} className={`px-6 py-2 rounded-full text-sm transition-colors duration-300 relative ${isYearly ? 'bg-purple-500 shadow-md' : 'hover:bg-white/10'}`}>
-                                Yearly <span className="absolute -top-2 -right-2 bg-yellow-400 text-black text-[10px] font-bold px-2 py-0.5 rounded-full">SAVE 20%</span>
+                            <button onClick={() => setIsYearly(true)} className={`px-6 py-2 rounded-full text-base transition-colors duration-300 relative ${isYearly ? 'bg-purple-500 shadow-md' : 'hover:bg-purple-500/10'}`}>
+                                Yearly
+                                <span className="absolute -top-2.5 -right-3 bg-emerald-400 text-black text-[10px] font-bold px-2 py-0.5 rounded-full shadow-lg animate-pulse">
+                                    SAVE 35%
+                                </span>
                             </button>
                         </div>
                     </div>
                 </div>
 
                 {/* Bundle Packages Section */}
-                <div className="w-full bg-[#f9f9fb] px-6 sm:px-10 lg:px-20 py-24">
-                    <div className="max-w-7xl mx-auto text-center mb-16">
+                <div className="w-full bg-[#f9f9fb] px-6 sm:px-10 lg:px-20 py-20">
+                    <div className="flex flex-col items-center justify-center max-w-7xl mx-auto text-center mb-16">
                         <h2 className="text-4xl sm:text-5xl font-lato font-bold text-[#101a4b]">All-In-One Bundles</h2>
                         <p className="text-base sm:text-lg text-gray-600 mt-4 max-w-2xl mx-auto">
-                            Get the best value with our curated packages designed for businesses at every stage of growth. Prices shown are per month.
+                            Get the best value with our curated packages designed for businesses at every stage of growth.
                         </p>
                     </div>
 
                     <div className="grid gap-8 grid-cols-1 lg:grid-cols-3 max-w-7xl mx-auto items-start">
                         {bundlePackages.map((pkg) => {
-                            const displayPrice = isYearly ? Math.round(pkg.price * 12 * 0.8) : pkg.price;
-                            const originalDisplayPrice = isYearly ? pkg.originalPrice * 12 : pkg.originalPrice;
+                            // --- NEW PRICING LOGIC AS PER YOUR INSTRUCTIONS ---
+                            const monthlySalePrice = pkg.price;
+                            const monthlyMRP = pkg.originalPrice; // This is now pre-calculated to be 25% higher
+
+                            // Yearly price is 35% OFF the new MRP
+                            const yearlyMonthlyEquivalent = monthlyMRP * (1 - 0.35); // 65% of MRP
+                            const totalYearlyBill = Math.round(yearlyMonthlyEquivalent * 12);
+
+                            // Determine which price to show in the large font
+                            const displayPrice = isYearly ? yearlyMonthlyEquivalent : monthlySalePrice;
+
+                            // The strikethrough price is always the monthly MRP
+                            const originalDisplayPrice = monthlyMRP;
+
+                            // Savings percentages are now fixed based on the new logic
+                            const monthlySavingsPercent = 20; // It's always 20% because MRP is 25% higher
+                            const yearlySavingsPercent = 35;  // As per your instruction
+                            const displaySavingsPercent = isYearly ? yearlySavingsPercent : monthlySavingsPercent;
 
                             return (
                                 <div key={pkg.name} className={`bg-white rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300 border-2 relative overflow-hidden ${pkg.popular ? 'border-purple-500 transform lg:scale-105' : 'border-transparent'}`}>
@@ -243,9 +266,20 @@ const PricingPage = () => {
                                         <p className="text-gray-600 text-sm min-h-[40px]">{pkg.description}</p>
                                         <div className="my-6 text-left">
                                             <span className="text-gray-400 line-through">₹{originalDisplayPrice.toLocaleString('en-IN')}</span>
+
                                             <div className="flex items-baseline gap-2">
-                                                <span className="text-5xl font-bold text-[#101a4b]">₹{displayPrice.toLocaleString('en-IN')}</span>
-                                                <span className="text-gray-500">/{isYearly ? 'year' : 'month'}</span>
+                                                <span className="text-5xl font-bold text-[#101a4b]">₹{Math.round(displayPrice).toLocaleString('en-IN')}</span>
+                                                <span className="text-gray-500">/month</span>
+                                            </div>
+                                            {isYearly && (
+                                                <p className="text-sm font-semibold text-gray-600 mt-1">
+                                                    Billed as ₹{totalYearlyBill.toLocaleString('en-IN')} per year
+                                                </p>
+                                            )}
+
+                                            <div className="inline-flex items-center gap-1.5 bg-emerald-100 text-emerald-800 font-bold text-sm px-3 py-1.5 rounded-full mt-2 shadow-sm">
+                                                <Sparkles className="w-4 h-4 text-emerald-600" />
+                                                <span>You Save {displaySavingsPercent.toFixed(0)}%</span>
                                             </div>
                                         </div>
                                         <button onClick={() => openPopup(pkg.name)} className={`w-full py-3 rounded-lg font-semibold transition-all duration-300 ${pkg.popular ? 'bg-purple-500 text-white hover:bg-purple-600' : 'bg-purple-100 text-purple-700 hover:bg-purple-200'}`}>
@@ -301,14 +335,29 @@ const PricingPage = () => {
                         return(
                             <div key={service.name} className="grid gap-8 grid-cols-1 md:grid-cols-2 lg:grid-cols-3 max-w-7xl mx-auto">
                                 {service.plans.map(plan => {
-                                    const displayPrice = isYearly && !isOneTime ? Math.round(plan.price * 12 * 0.8) : plan.price;
+                                    // Logic for individual services remains the same as before
+                                    const monthlyPrice = plan.price;
+                                    const discountedMonthlyEquivalent = monthlyPrice * (1 - YEARLY_DISCOUNT_PERCENT / 100);
+                                    const totalYearlyPrice = Math.round(discountedMonthlyEquivalent * 12);
+
+                                    const displayPrice = (isYearly && !isOneTime) ? discountedMonthlyEquivalent : monthlyPrice;
+
                                     return (
                                         <div key={plan.name} className="bg-gray-50 rounded-xl p-8 border hover:shadow-xl hover:border-purple-300 transition-all duration-300 flex flex-col">
                                             <h3 className="text-xl font-bold text-purple-700">{plan.name}</h3>
-                                            <p className="text-4xl font-bold my-4 text-[#101a4b]">₹{displayPrice.toLocaleString('en-IN')}</p>
-                                            <p className="text-sm text-gray-500 mb-6 h-5">
-                                                {isOneTime ? 'One-Time Payment' : (isYearly ? 'Billed Annually' : 'Per Month')}
-                                            </p>
+                                            <div className="my-4">
+                                                <p className="text-4xl font-bold text-[#101a4b]">
+                                                    ₹{Math.round(displayPrice).toLocaleString('en-IN')}
+                                                    {!isOneTime && <span className="text-lg font-medium text-gray-500">/mo</span>}
+                                                </p>
+                                                <p className="text-sm text-gray-500 mt-1 h-5">
+                                                    {isOneTime ? 'One-Time Payment' :
+                                                        isYearly ? `Billed as ₹${totalYearlyPrice.toLocaleString('en-IN')} annually` :
+                                                            'Billed monthly'
+                                                    }
+                                                </p>
+                                            </div>
+
                                             <ul className="space-y-3 text-sm text-gray-700 flex-grow">
                                                 {plan.features.map((feature, i) => (
                                                     <li key={i} className="flex items-start gap-3">
@@ -390,10 +439,13 @@ const PricingPage = () => {
                             <div className="flex-shrink-0 flex flex-col gap-4 w-full sm:w-auto">
                                 <button
                                     onClick={() => openPopup("Custom Quote")}
-                                    className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3 bg-white text-purple-600 rounded-lg font-bold hover:bg-gray-100 shadow-lg transition-all duration-300 hover:cursor-pointer"
+                                    className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3 bg-white text-purple-600 rounded-lg font-bold hover:bg-gray-100 shadow-lg transition-all duration-300"
                                 >
                                     Get a Free Consultation
                                     <ArrowRight className="w-5 h-5" />
+                                </button>
+                                <button className="w-full sm:w-auto inline-block px-8 py-3 text-center border-2 border-white/50 text-white rounded-lg font-medium hover:bg-white/10 transition-all duration-300">
+                                    Contact Sales
                                 </button>
                             </div>
                         </div>
