@@ -2,10 +2,11 @@ import React from 'react';
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faAngleRight, faCircleArrowDown, faLocationArrow } from "@fortawesome/free-solid-svg-icons";
 import Header from "./Header.jsx";
-import {Link} from "react-router-dom"
-import CalendlyButton from "@/components/CalendlyButton.jsx";
+import {useCalendly} from "@/context/CalendlyContext.jsx";
 
 const HeroSection = () => {
+    const { openCalendlyPopup } = useCalendly();
+
     return (
         <>
             <div className="flex flex-col items-center justify-center w-full">
@@ -33,7 +34,16 @@ const HeroSection = () => {
                         </div>
 
                         <div className="flex flex-col md:flex-row items-center justify-center gap-4 sm:gap-6 md:gap-10">
-                            <CalendlyButton />
+                            <button
+                                onClick={openCalendlyPopup}
+                                className="rounded-full px-6 py-3 bg-gradient-to-tr from-purple-500 to-purple-300
+                                 text-white text-sm sm:text-base md:text-lg shadow-md
+                                 hover:opacity-90 transition-all duration-300 hover:cursor-pointer
+                                 flex items-center justify-center"
+                            >
+                                Free Consultation
+                                <FontAwesomeIcon icon={faLocationArrow} className="ml-2" />
+                            </button>
                             <a href="https://drive.google.com/file/d/1CdZH0ACV2eDdKxxNHqRLNP_n3AdBDIdd/view?usp=sharing"
                                target="_blank"
                                className="text-white text-base sm:text-lg md:text-xl transition-all hover:underline underline-offset-8">

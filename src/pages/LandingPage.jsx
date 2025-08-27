@@ -3,10 +3,13 @@ import React, { useState, useEffect } from "react";
 import { Button } from "@/components/ui/button.jsx";
 import { Card, CardContent } from "@/components/ui/card.jsx";
 import { logos } from "../data/logoTestimonial.json";
-import CalendlyButton from "@/components/CalendlyButton.jsx";
+import {useCalendly} from "@/context/CalendlyContext.jsx";
+import {FontAwesomeIcon} from "@fortawesome/react-fontawesome";
+import {faLocationArrow} from "@fortawesome/free-solid-svg-icons";
 
 export default function LandingPage() {
     const [timeLeft, setTimeLeft] = useState(300); // 1 hour in seconds
+    const { openCalendlyPopup } = useCalendly();
 
     useEffect(() => {
         const timer = setInterval(() => {
@@ -26,10 +29,6 @@ export default function LandingPage() {
         const s = String(seconds % 60).padStart(2, "0");
         return `${h}:${m}:${s}`;
     };
-
-    const handleClick = () => {
-        window.open("https://calendly.com/letsteamb/quick-chat", "_blank")
-    }
 
     const reviews = [
         {
@@ -119,7 +118,7 @@ export default function LandingPage() {
                          transform hover:scale-105 transition-all duration-300
                          mb-10 sm:mb-16 hover:cursor-pointer overflow-hidden"
 
-                        onClick={handleClick}
+                        onClick={openCalendlyPopup}
                     >
                         {/* Shiny effect */}
                         <span className="absolute inset-0 bg-gradient-to-r from-transparent via-white/70 to-transparent translate-x-[-100%] animate-shine"></span>
@@ -336,7 +335,7 @@ export default function LandingPage() {
                          transform hover:scale-105 transition-all duration-300
                          mb-10 sm:mb-16 hover:cursor-pointer overflow-hidden"
 
-                        onClick={handleClick}
+                        onClick={openCalendlyPopup}
                     >
                         {/* Shiny effect */}
                         <span className="absolute inset-0 bg-gradient-to-r from-transparent via-white/70 to-transparent translate-x-[-100%] animate-shine"></span>
@@ -504,7 +503,7 @@ export default function LandingPage() {
                                  transform hover:scale-105 transition-all duration-300
                                  mb-10 sm:mb-16 hover:cursor-pointer overflow-hidden"
 
-                                onClick={handleClick}
+                                onClick={openCalendlyPopup}
                             >
                                 <span className="absolute inset-0 bg-gradient-to-r from-transparent via-white/70 to-transparent translate-x-[-100%] animate-shine"></span>
                                 <span className="relative z-10">Book Free Consultation Now</span>
@@ -527,7 +526,16 @@ export default function LandingPage() {
                     <div className="text-base sm:text-lg font-semibold">
                         🎉 Limited Time Offer – Boost Your Business Today!
                     </div>
-                    <CalendlyButton />
+                    <button
+                        onClick={openCalendlyPopup}
+                        className="rounded-full px-6 py-3 bg-gradient-to-tr from-purple-500 to-purple-300
+                         text-white text-sm sm:text-base md:text-lg shadow-md
+                         hover:opacity-90 transition-all duration-300 hover:cursor-pointer
+                         flex items-center justify-center"
+                    >
+                        Free Consultation
+                        <FontAwesomeIcon icon={faLocationArrow} className="ml-2" />
+                    </button>
                 </div>
             </div>
         </div>

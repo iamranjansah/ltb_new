@@ -1,7 +1,7 @@
 import React, { useState } from "react";
-import Header from "../components/Header.jsx"; // Assuming path
-import Footer from "../components/Footer.jsx"; // Assuming path
-import { usePopup } from "../context/PopupContext.jsx"; // Assuming path
+import Header from "../components/Header.jsx";
+import Footer from "../components/Footer.jsx";
+import { usePopup } from "../context/PopupContext.jsx";
 import {
     Award,
     Star,
@@ -17,6 +17,7 @@ import {
     ArrowRight,
     Sparkles,
 } from "lucide-react";
+import {useCalendly} from "@/context/CalendlyContext.jsx";
 
 // --- Data updated with new MRP logic ---
 // The originalPrice (MRP) is now 25% higher than the sale price (price).
@@ -189,6 +190,7 @@ const PricingPage = () => {
     const [activeService, setActiveService] = useState(individualServices[0].name);
     const [openFaq, setOpenFaq] = useState(0);
     const { openPopup } = usePopup();
+    const { openCalendlyPopup } = useCalendly();
 
     // This is now only used for Individual Services
     const YEARLY_DISCOUNT_PERCENT = 20;
@@ -437,7 +439,7 @@ const PricingPage = () => {
                             {/* Buttons */}
                             <div className="flex-shrink-0 flex flex-col gap-4 w-full sm:w-auto">
                                 <button
-                                    onClick={() => openPopup("Custom Quote")}
+                                    onClick={() => openCalendlyPopup()}
                                     className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3 bg-white text-purple-600 rounded-lg font-bold hover:bg-gray-100 shadow-lg transition-all duration-300 hover:cursor-pointer"
                                 >
                                     Get a Free Consultation
