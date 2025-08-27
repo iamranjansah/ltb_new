@@ -12,6 +12,7 @@ import PrivacyPolicyPage from "@/pages/PrivacyPolicy.jsx";
 import TermsAndConditionsPage from "@/pages/TermsAndConditionsPage.jsx";
 import {FloatingWhatsApp} from 'react-floating-whatsapp';
 import NotFoundPage from "@/pages/NotFoundPage.jsx";
+import PricingPage from "@/pages/PricingPage.jsx";
 
 const App = () => {
     return (
@@ -38,6 +39,7 @@ const App = () => {
                     <Route path="/" element={<Homepage />} />
                     <Route path="/about" element={<AboutUs />} />
                     <Route path="/portfolio" element={<PortfolioPage />} />
+                    <Route path="/pricing" element={<PricingPage />} />
                     <Route path="/privacy-policy" element={<PrivacyPolicyPage />} />
                     <Route path="/terms-and-conditions" element={<TermsAndConditionsPage />} />
                     <Route path="/join-us" element={<LandingPage />} />
