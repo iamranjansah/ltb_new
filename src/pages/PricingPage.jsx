@@ -209,25 +209,24 @@ const PricingPage = () => {
                         <p className="text-white/90 mt-6 text-base sm:text-lg max-w-2xl">
                             Choose the perfect plan to grow your business. Simple, transparent, and designed for results. All bundles include a satisfaction guarantee.
                         </p>
+                    </div>
+                </div>
 
+                {/* Bundle Packages Section */}
+                <div className="w-full bg-[#f9f9fb] px-6 sm:px-10 lg:px-20 pb-20">
+                    <div className="flex flex-col items-center justify-center max-w-7xl mx-auto text-center mb-16">
                         {/* Monthly/Yearly Toggle */}
-                        <div className="mt-10 flex items-center justify-center gap-2 bg-white/10 p-1.5 rounded-full text-white font-medium">
-                            <button onClick={() => setIsYearly(false)} className={`px-6 py-2 rounded-full text-base transition-colors duration-300 ${!isYearly ? 'bg-purple-500 shadow-md' : 'hover:bg-purple-500/10'}`}>
+                        <div className="mt-10 flex items-center justify-center gap-2 bg-purple-500/10 mb-10 p-1.5 rounded-full text-purple-700 font-medium *:hover:cursor-pointer">
+                            <button onClick={() => setIsYearly(false)} className={`px-6 py-2 rounded-full text-base transition-colors duration-300 ${!isYearly ? 'bg-purple-500 text-white shadow-md' : 'hover:bg-purple-500/10'}`}>
                                 Monthly
                             </button>
-                            <button onClick={() => setIsYearly(true)} className={`px-6 py-2 rounded-full text-base transition-colors duration-300 relative ${isYearly ? 'bg-purple-500 shadow-md' : 'hover:bg-purple-500/10'}`}>
+                            <button onClick={() => setIsYearly(true)} className={`px-6 py-2 rounded-full text-base transition-colors duration-300 relative ${isYearly ? 'bg-purple-500 text-white shadow-md' : 'hover:bg-purple-500/10'}`}>
                                 Yearly
                                 <span className="absolute -top-2.5 -right-3 bg-emerald-400 text-black text-[10px] font-bold px-2 py-0.5 rounded-full shadow-lg animate-pulse">
                                     SAVE 35%
                                 </span>
                             </button>
                         </div>
-                    </div>
-                </div>
-
-                {/* Bundle Packages Section */}
-                <div className="w-full bg-[#f9f9fb] px-6 sm:px-10 lg:px-20 py-20">
-                    <div className="flex flex-col items-center justify-center max-w-7xl mx-auto text-center mb-16">
                         <h2 className="text-4xl sm:text-5xl font-lato font-bold text-[#101a4b]">All-In-One Bundles</h2>
                         <p className="text-base sm:text-lg text-gray-600 mt-4 max-w-2xl mx-auto">
                             Get the best value with our curated packages designed for businesses at every stage of growth.
@@ -282,7 +281,7 @@ const PricingPage = () => {
                                                 <span>You Save {displaySavingsPercent.toFixed(0)}%</span>
                                             </div>
                                         </div>
-                                        <button onClick={() => openPopup(pkg.name)} className={`w-full py-3 rounded-lg font-semibold transition-all duration-300 ${pkg.popular ? 'bg-purple-500 text-white hover:bg-purple-600' : 'bg-purple-100 text-purple-700 hover:bg-purple-200'}`}>
+                                        <button onClick={() => openPopup(pkg.name)} className={`w-full py-3 rounded-lg font-semibold transition-all duration-300 hover:cursor-pointer ${pkg.popular ? 'bg-purple-500 text-white hover:bg-purple-600' : 'bg-purple-100 text-purple-700 hover:bg-purple-200'}`}>
                                             Choose Plan
                                         </button>
                                         <div className="mt-8 text-left">
@@ -314,7 +313,7 @@ const PricingPage = () => {
                 </div>
 
                 {/* Individual Services Section */}
-                <div className="w-full bg-white px-6 sm:px-10 lg:px-20 py-24">
+                <div className="w-full bg-white px-6 sm:px-10 lg:px-20 py-20">
                     <div className="max-w-7xl mx-auto text-center mb-16">
                         <h2 className="text-4xl sm:text-5xl font-lato font-bold text-[#101a4b]">Individual Services</h2>
                         <p className="text-base sm:text-lg text-gray-600 mt-4 max-w-2xl mx-auto">
@@ -323,7 +322,7 @@ const PricingPage = () => {
                     </div>
                     <div className="flex flex-wrap justify-center gap-x-4 gap-y-3 mb-12">
                         {individualServices.map((service) => (
-                            <button key={service.name} onClick={() => setActiveService(service.name)} className={`flex items-center gap-3 px-5 py-3 rounded-full text-sm font-medium border-2 transition-all duration-300 ${activeService === service.name ? 'bg-purple-500 text-white border-purple-500' : 'border-gray-300 text-gray-700 hover:border-purple-400 hover:text-purple-600 bg-white'}`}>
+                            <button key={service.name} onClick={() => setActiveService(service.name)} className={`flex items-center gap-3 px-5 py-3 rounded-full text-sm font-medium border-2 transition-all duration-300 hover:cursor-pointer ${activeService === service.name ? 'bg-purple-500 text-white border-purple-500' : 'border-gray-300 text-gray-700 hover:border-purple-400 hover:text-purple-600 bg-white'}`}>
                                 {service.icon}
                                 <span>{service.name.replace(" [One Time]", "")}</span>
                             </button>
@@ -366,7 +365,7 @@ const PricingPage = () => {
                                                     </li>
                                                 ))}
                                             </ul>
-                                            <button onClick={() => openPopup(`${service.name} - ${plan.name}`)} className="mt-8 w-full py-3 rounded-lg font-semibold bg-white border-2 border-purple-500 text-purple-600 hover:bg-purple-500 hover:text-white transition-colors">
+                                            <button onClick={() => openPopup(`${service.name} - ${plan.name}`)} className="mt-8 w-full py-3 rounded-lg font-semibold bg-white border-2 border-purple-500 text-purple-600 hover:bg-purple-500 hover:text-white transition-colors hover:cursor-pointer">
                                                 Select Plan
                                             </button>
                                         </div>
@@ -378,7 +377,7 @@ const PricingPage = () => {
                 </div>
 
                 {/* Add-on services */}
-                <div className="w-full bg-[#f9f9fb] px-6 sm:px-10 lg:px-20 py-24">
+                <div className="w-full bg-[#f9f9fb] px-6 sm:px-10 lg:px-20 py-20">
                     <div className="max-w-5xl mx-auto text-center mb-16">
                         <h2 className="text-4xl sm:text-5xl font-lato font-bold text-[#101a4b]">Enhance Your Package</h2>
                         <p className="text-base sm:text-lg text-gray-600 mt-4 max-w-2xl mx-auto">
@@ -400,7 +399,7 @@ const PricingPage = () => {
                 </div>
 
                 {/* FAQ Section */}
-                <div className="w-full bg-white px-6 sm:px-10 lg:px-20 py-24">
+                <div className="w-full bg-white px-6 sm:px-10 lg:px-20 py-20">
                     <div className="max-w-4xl mx-auto">
                         <h2 className="text-4xl font-lato font-bold text-center text-[#101a4b] mb-12">Frequently Asked Questions</h2>
                         <div className="space-y-4">
@@ -422,7 +421,7 @@ const PricingPage = () => {
                 </div>
 
                 {/* Call to Action Section */}
-                <div className="w-full bg-[#f9f9fb] px-6 sm:px-10 lg:px-20 py-24">
+                <div className="w-full bg-[#f9f9fb] px-6 sm:px-10 lg:px-20 py-20">
                     <div className="max-w-6xl mx-auto bg-gradient-to-r from-[#101a4b] to-purple-600 rounded-2xl shadow-2xl p-10 sm:p-16 transform hover:scale-[1.02] transition-transform duration-500">
                         <div className="flex flex-col lg:flex-row items-center justify-between gap-8">
                             {/* Text Content */}
@@ -439,13 +438,10 @@ const PricingPage = () => {
                             <div className="flex-shrink-0 flex flex-col gap-4 w-full sm:w-auto">
                                 <button
                                     onClick={() => openPopup("Custom Quote")}
-                                    className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3 bg-white text-purple-600 rounded-lg font-bold hover:bg-gray-100 shadow-lg transition-all duration-300"
+                                    className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3 bg-white text-purple-600 rounded-lg font-bold hover:bg-gray-100 shadow-lg transition-all duration-300 hover:cursor-pointer"
                                 >
                                     Get a Free Consultation
                                     <ArrowRight className="w-5 h-5" />
-                                </button>
-                                <button className="w-full sm:w-auto inline-block px-8 py-3 text-center border-2 border-white/50 text-white rounded-lg font-medium hover:bg-white/10 transition-all duration-300">
-                                    Contact Sales
                                 </button>
                             </div>
                         </div>
