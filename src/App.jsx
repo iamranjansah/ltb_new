@@ -13,6 +13,7 @@ import TermsAndConditionsPage from "@/pages/TermsAndConditionsPage.jsx";
 import {FloatingWhatsApp} from 'react-floating-whatsapp';
 import NotFoundPage from "@/pages/NotFoundPage.jsx";
 import PricingPage from "@/pages/PricingPage.jsx";
+import MetaGoogleAdEstimator from "@/pages/MetaGoogleAdEstimator.jsx";
 
 const App = () => {
     return (
@@ -42,8 +43,10 @@ const App = () => {
                     <Route path="/pricing" element={<PricingPage />} />
                     <Route path="/privacy-policy" element={<PrivacyPolicyPage />} />
                     <Route path="/terms-and-conditions" element={<TermsAndConditionsPage />} />
-                    <Route path="/join-us" element={<LandingPage />} />
 
+                    <Route path="/ad-estimator" element={<MetaGoogleAdEstimator />} />
+
+                    <Route path="/join-us" element={<LandingPage />} />
                     <Route path="*" element={<NotFoundPage />} />
                 </Routes>
             </Router>
