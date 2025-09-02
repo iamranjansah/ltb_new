@@ -15,6 +15,7 @@ import NotFoundPage from "@/pages/NotFoundPage.jsx";
 import PricingPage from "@/pages/PricingPage.jsx";
 import MetaGoogleAdEstimator from "@/pages/MetaGoogleAdEstimator.jsx";
 import ServicesPage from "@/pages/ServicesPage.jsx";
+import ContactUsPage from "@/pages/ContactUsPage.jsx";
 
 const App = () => {
     return (
@@ -43,6 +44,7 @@ const App = () => {
                     <Route path="/services" element={<ServicesPage />} />
                     <Route path="/portfolio" element={<PortfolioPage />} />
                     <Route path="/pricing" element={<PricingPage />} />
+                    <Route path="/contact" element={<ContactUsPage />} />
                     <Route path="/privacy-policy" element={<PrivacyPolicyPage />} />
                     <Route path="/terms-and-conditions" element={<TermsAndConditionsPage />} />
 

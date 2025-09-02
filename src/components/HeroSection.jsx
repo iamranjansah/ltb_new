@@ -61,14 +61,22 @@ const HeroSection = () => {
                     <div className="absolute left-1/2 top-3 sm:top-4 md:top-5 -translate-x-1/2 w-[95%] sm:w-[100%] lg:w-[750px] h-[180px] sm:h-[280px] md:h-[350px] lg:h-[405px] rounded-2xl bg-purple-300 z-20 blur-[0.04rem] shadow-md"></div>
                     <div className="absolute left-1/2 top-0 -translate-x-1/2 w-full lg:w-[800px] h-[180px] sm:h-[280px] md:h-[350px] lg:h-[400px] rounded-2xl bg-purple-600 z-30 shadow-md"></div>
 
-                    {/* Responsive video container */}
-                    <div className="relative w-full lg:w-[800px] h-[180px] sm:h-[280px] md:h-[350px] lg:h-[400px] rounded-2xl border-4 lg:border-[10px] border-purple-600 z-50 flex items-center justify-center shadow-2xl overflow-hidden">
-                        <iframe
-                            src="https://www.youtube.com/embed/vB2LCDN4Hag?autoplay=0&mute=0&loop=0&playlist=vB2LCDN4Hag&controls=1&modestbranding=1&rel=0"
-                            allow="autoplay; encrypted-media"
-                            allowFullScreen
-                            className="w-full h-full"
-                        />
+                    {/* Responsive video container - FIXED with padding approach */}
+                    <div className="relative w-full lg:w-[800px] h-[180px] sm:h-[280px] md:h-[350px] lg:h-[400px] rounded-2xl bg-purple-600 p-1 lg:p-[10px] z-50 shadow-2xl">
+                        <div className="w-full h-full rounded-xl lg:rounded-lg overflow-hidden bg-black">
+                            <iframe
+                                src="https://player.vimeo.com/video/1115069254?autoplay=0&muted=0&controls=1&title=0&byline=0&portrait=0&pip=0&dnt=1"
+                                className="w-full h-full"
+                                frameBorder="0"
+                                allow="autoplay; fullscreen"
+                                allowFullScreen
+                                style={{
+                                    display: 'block',
+                                    border: 'none',
+                                    pointerEvents: 'auto'
+                                }}
+                            ></iframe>
+                        </div>
                     </div>
                 </div>
             </div>
