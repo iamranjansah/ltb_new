@@ -11,6 +11,7 @@ import LogoTestimonial from "../components/logoTestimonial.jsx";
 import { useEffect, useState } from "react";
 import { useLocation } from "react-router-dom";
 import TestimonialSection from "@/components/TestimonialSection.jsx";
+import WhyChooseUs from "@/components/WhyChooseUsSection.jsx";
 
 const Homepage = () => {
     const location = useLocation();
@@ -71,6 +72,7 @@ const Homepage = () => {
             <LogoTestimonial />
             <AboutUsSection />
             <ServicesSection />
+            <WhyChooseUs />
             <CaseStudies />
             <ClientSatisfaction />
             <TestimonialSection />

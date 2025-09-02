@@ -22,11 +22,9 @@ const AboutUsSection = () => {
                                 Our Journey, Vision, And Values
                             </h1>
                             <p className="text-sm sm:text-base lg:text-lg text-gray-700 w-full md:w-[90%] lg:w-[80%]">
-                                Managing multiple agencies can be overwhelming. We provide an all-in-one solution for web design, marketing, and content, so you can focus on growing your business.
-
-                                Our integrated team works seamlessly to deliver cohesive strategies and measurable results. We streamline processes, reduce complexity, and ensure your brand stays ahead of the competition.
-
-                                Innovation and efficiency drive everything we do. From ideas to execution, our goal is to create lasting impact and tangible growth for your business.
+                                At <span className={`font-semibold`}>Let’s Team B</span>, we are a Kolkata-based digital marketing agency dedicated to helping businesses build their <span className={`font-semibold`}>complete digital presence</span>. From <span className={`font-semibold`}>web design and development</span> to <span className={`font-semibold`}>SEO, Google & Meta ads, content, graphics, and video editing</span>, we provide an all-in-one solution so you can focus on scaling your business.
+                                <br/>
+                                    To become the most trusted digital marketing partner in Kolkata and India, helping businesses of all sizes leverage technology and creativity to grow faster, smarter, and stronger in today’s competitive market.
                             </p>
                         </div>
                     </div>

@@ -51,10 +51,7 @@ const AboutUsPage = () => {
                                     Our Vision
                                 </h2>
                                 <p className="text-base sm:text-lg text-gray-700 leading-relaxed max-w-2xl mx-auto lg:mx-0">
-                                    To empower businesses of all sizes to grow digitally with smart,
-                                    scalable, and human-centered solutions. We envision a future where
-                                    every brand — regardless of its scale — has access to tools and
-                                    strategies that help them compete, connect, and create lasting impact online.
+                                    To become <span className={`font-semibold`}>India’s most trusted digital marketing partner</span>, starting from our base in Kolkata. We envision a future where every business — from startups to enterprises — has access to smart, scalable, and affordable digital strategies that create lasting impact.
                                 </p>
                             </div>
                             {/* Image */}
@@ -83,11 +80,7 @@ const AboutUsPage = () => {
                                     Our Mission
                                 </h2>
                                 <p className="text-base sm:text-lg text-gray-700 leading-relaxed max-w-2xl mx-auto lg:mx-0">
-                                    To deliver innovative and affordable digital solutions that solve real-world
-                                    business challenges. We aim to partner with brands as their extended digital
-                                    team — creating impactful designs, scalable systems, and growth-driven
-                                    strategies while building long-term value through trust, creativity,
-                                    and measurable results.
+                                    Our mission is to deliver <span className={`font-semibold`}>innovative, affordable, and ROI-driven digital solutions</span> that solve real business challenges. While we serve businesses across India, our Kolkata roots keep us grounded in offering <span className={`font-semibold`}>personalized, reliable, and results-focused services</span>.
                                 </p>
                             </div>
                         </div>
@@ -116,9 +109,7 @@ const AboutUsPage = () => {
                             <h3 className="text-xl sm:text-2xl font-semibold text-[#101a4b]">Ranjan Kumar</h3>
                             <p className="text-purple-600 font-medium">Co-Founder & Marketing Head</p>
                             <p className="text-gray-600 mt-3 px-4 sm:px-6">
-                                Believes marketing is more than campaigns — it’s about building trust and genuine
-                                connections. With a people-first approach, he brings stories to life that not only
-                                capture attention but also create long-lasting impact for businesses and communities.
+                                Ranjan Kumar is a passionate <span className={`font-semibold`}>digital strategist in India</span>, specializing in <span className={`font-semibold`}>SEO, paid ads, and social media marketing</span>. He creates campaigns that not only promote brands but also <span className={`font-semibold`}>build trust, generate consistent leads, and ensure long-term success</span>. His vision is to make Let’s Team B the <span className={`font-semibold`}>go-to digital marketing agency in Kolkata and India</span>.
                             </p>
                         </div>
 
@@ -132,9 +123,7 @@ const AboutUsPage = () => {
                             <h3 className="text-xl sm:text-2xl font-semibold text-[#101a4b]">Nikhil Raj Barnwal</h3>
                             <p className="text-purple-600 font-medium">Co-Founder & Tech Lead</p>
                             <p className="text-gray-600 mt-3 px-4 sm:px-6">
-                                Sees technology as more than code — it’s a way to solve problems that matter. With a
-                                focus on scalability and simplicity, he crafts solutions that empower people, help
-                                businesses grow, and make digital experiences feel human.
+                                Nikhil Raj Barnwal is the <span className={`font-semibold`}>tech brain behind Let’s Team B</span>, building <span className={`font-semibold`}>scalable websites, systems, and automation tools</span> that simplify digital transformation. With expertise in <span className={`font-semibold`}>web development, WordPress, and custom solutions</span>, his mission is to help Indian businesses <span className={`font-semibold`}>grow seamlessly from Kolkata to global markets</span>.
                             </p>
                         </div>
                     </div>

@@ -109,7 +109,6 @@ const CaseStudies = () => {
                                 style={{ width: `${dimensions.cardWidthRem}rem` }}
                             >
                                 <div
-                                    // ENHANCEMENT: Made scaling responsive. No scale on mobile, scale on desktop.
                                     className={`flex flex-col items-start justify-center gap-4 transition-all duration-500 ${
                                         currentSlide === index ? 'scale-100' : 'md:scale-75 md:opacity-60'
                                     }`}

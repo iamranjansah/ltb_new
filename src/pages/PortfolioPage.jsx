@@ -6,7 +6,7 @@ import { Eye, ExternalLink, Calendar, User, Tag, ArrowRight } from "lucide-react
 import {projects} from "../data/projectsData.json"
 import {usePopup} from "../context/PopupContext.jsx";
 import LogoTestimonial from "@/components/logoTestimonial.jsx";
-const categories = ["All", "Web", "Video Editing", "Graphic Designing"];
+const categories = ["All", "Web", "Video Editing", "Graphic Designing", "Ads"];
 
 const PortfolioPage = () => {
     const [activeCategory, setActiveCategory] = useState("All");
@@ -38,7 +38,7 @@ const PortfolioPage = () => {
                                 Transforming Ideas Into Digital Excellence.
                             </h2>
                             <p className="text-white mt-6 text-base sm:text-lg">
-                                Discover how we've partnered with innovative companies to create exceptional digital experiences. From startups to enterprises, our work speaks for itself through measurable results and lasting impact.
+                                At <span className={`font-semibold`}>Let’s Team B</span>, we believe every project is an opportunity to create impact. From startups to established enterprises, we’ve partnered with businesses across India to craft <span className={`font-semibold`}>websites, videos, and designs</span> that deliver measurable growth.
                             </p>
                         </div>
                         {/* Image */}

@@ -23,8 +23,8 @@ const Header = () => {
                 <div className="hidden md:flex items-center justify-center gap-10 text-base">
                     <Link to="/about">About</Link>
                     <Link to="/portfolio">Porfolio</Link>
-                    <Link to="/#services">Services</Link>
-                    <Link to="/pricing">Pricing</Link>
+                    <Link to="/services">Services</Link>
+                    <Link to="/ad-estimator">Ad Estimator</Link>
                 </div>
 
                 {/* Desktop Button */}
@@ -52,8 +52,8 @@ const Header = () => {
                 <div className="md:hidden absolute top-[100%] left-0 w-full bg-[#1d2158] text-white flex flex-col items-center py-6 gap-6 shadow-lg z-40 animate-slide-down">
                     <Link to="/about" onClick={() => setMenuOpen(false)}>About</Link>
                     <Link to="/portfolio" onClick={() => setMenuOpen(false)}>Portfolio</Link>
-                    <Link to="/#services" onClick={() => setMenuOpen(false)}>Services</Link>
-                    <Link to="/pricing" onClick={() => setMenuOpen(false)}>Pricing</Link>
+                    <Link to="/services" onClick={() => setMenuOpen(false)}>Services</Link>
+                    <Link to="/ad-estimator" onClick={() => setMenuOpen(false)}>Ad Estimator</Link>
                     <button
                         className="mt-4 rounded-full px-6 py-2 text-white bg-purple-600 hover:bg-purple-700"
                         onClick={() => openPopup(null)}

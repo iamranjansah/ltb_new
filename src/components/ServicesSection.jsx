@@ -42,7 +42,7 @@ const ServicesSection = () => {
     const {openPopup} = usePopup();
 
     return (
-        <div className="flex items-center justify-center bg-[#f1f1f3] w-full px-4 sm:px-6 lg:px-8 py-16 lg:py-24 font-poppins" id={'services'}>
+        <div className="flex items-center justify-center bg-[#f1f1f3] w-full px-4 sm:px-6 lg:px-8 py-16 lg:py-24 font-poppins">
             <div className="flex flex-col items-center justify-center gap-4 w-full max-w-7xl mx-auto">
                 <div className="text-center px-6 py-1.5 bg-purple-200 text-purple-800 rounded-full font-lato text-sm">
                     Services

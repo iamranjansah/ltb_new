@@ -14,6 +14,7 @@ import {FloatingWhatsApp} from 'react-floating-whatsapp';
 import NotFoundPage from "@/pages/NotFoundPage.jsx";
 import PricingPage from "@/pages/PricingPage.jsx";
 import MetaGoogleAdEstimator from "@/pages/MetaGoogleAdEstimator.jsx";
+import ServicesPage from "@/pages/ServicesPage.jsx";
 
 const App = () => {
     return (
@@ -39,6 +40,7 @@ const App = () => {
                 <Routes>
                     <Route path="/" element={<Homepage />} />
                     <Route path="/about" element={<AboutUs />} />
+                    <Route path="/services" element={<ServicesPage />} />
                     <Route path="/portfolio" element={<PortfolioPage />} />
                     <Route path="/pricing" element={<PricingPage />} />
                     <Route path="/privacy-policy" element={<PrivacyPolicyPage />} />

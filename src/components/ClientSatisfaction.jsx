@@ -42,21 +42,21 @@ const ClientSatisfaction = () => {
                         </div>
                         <h1 className="font-lato text-3xl md:text-4xl lg:text-[2.8rem] leading-tight font-semibold text-[#101a4b]">
                             <FontAwesomeIcon icon={faAngleRight} className="text-[#B589D6] mr-1" />
-                            Clients Adore Our Support, And You Will Too
+                            Client Satisfaction – Why Businesses Trust Let’s TeamB
                         </h1>
-                        <p className="text-base md:text-lg text-gray-600">
-                            Our dedicated team provides unparalleled support, ensuring your business has the reliable foundation it needs to flourish. We're committed to your success every step of the way.
+                        <p className="text-base text-gray-600">
+                            At <span className={`font-semibold`}>Let’s TeamB</span>, we believe our success is measured by our clients’ success. That’s why businesses across Kolkata and beyond choose us as their <span className={`font-semibold`}>digital marketing partner</span>. Our dedicated team provides unparalleled support, reliable solutions, and high-quality services that ensure your brand keeps growing.
                         </p>
 
                         {/* Sub-points */}
                         <div className="flex flex-col sm:flex-row items-start justify-start gap-6 mt-4 w-full">
                             <div className="flex-1">
                                 <h3 className="font-bold text-lg text-[#101a4b]">High Standard</h3>
-                                <p className="text-gray-600 text-sm">Top-tier solutions tailored for your business needs.</p>
+                                <p className="text-gray-600 text-sm">We deliver top-tier digital solutions tailored to your business goals.</p>
                             </div>
                             <div className="flex-1">
                                 <h3 className="font-bold text-lg text-[#101a4b]">Reliable Solutions</h3>
-                                <p className="text-gray-600 text-sm">Consistent and dependable services you can count on.</p>
+                                <p className="text-gray-600 text-sm">Our clients value us for our consistency, transparency, and dependability.</p>
                             </div>
                         </div>
                     </div>

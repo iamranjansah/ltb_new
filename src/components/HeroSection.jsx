@@ -25,7 +25,7 @@ const HeroSection = () => {
                                 </h1>
                             </div>
                             <p className="text-[0.8rem] sm:text-[0.9rem] sm:text-base text-center">
-                                Get websites, SEO, Ads, Graphics & Videos that actually drive business growth.
+                                Websites, SEO, Ads, Graphics & Videos – All in One Place to Drive Real Business Growth in Kolkata & Beyond.
                             </p>
                             <p className="text-xs sm:text-sm text-gray-300 mt-3 flex items-center justify-center gap-2">
                                 <img src={`verified.png`} alt="verified-icon" className="w-5 sm:w-6 md:w-8" />
