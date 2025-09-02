@@ -146,7 +146,7 @@ const ServicesPage = () => {
     ];
 
     const stats = [
-        { number: "150+", label: "Projects Completed", icon: Trophy },
+        { number: "50+", label: "Projects Completed", icon: Trophy },
         { number: "98%", label: "Client Satisfaction", icon: Users },
         { number: "5x", label: "Average ROI Increase", icon: TrendingUp },
         { number: "24/7", label: "Support Available", icon: Smartphone }
