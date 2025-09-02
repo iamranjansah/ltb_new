@@ -168,7 +168,10 @@ const ServicesPage = () => {
                             <p className="text-white mt-6 text-base sm:text-lg">
                                 At <span className="font-semibold">Let's Team B</span>, we offer a wide range of <span className="font-semibold">digital marketing and design services</span> to help businesses build a strong online presence and achieve measurable growth. Whether you need a website, SEO, ads, graphics, or videos, our team delivers <span className="font-semibold">creative and results-driven solutions</span> tailored to your goals.
                             </p>
-                            <button className="mt-8 inline-flex items-center gap-2 px-8 py-3 bg-white text-[#101a4b] rounded-lg font-medium hover:shadow-lg transition-all duration-300">
+                            <button
+                                className="mt-8 inline-flex items-center gap-2 px-8 py-3 bg-white text-[#101a4b] rounded-lg font-medium hover:shadow-lg hover:cursor-pointer transition-all duration-300"
+                                onClick={openCalendlyPopup}
+                            >
                                 Get Free Consultation
                                 <ArrowRight size={18} />
                             </button>
