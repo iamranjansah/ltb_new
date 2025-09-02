@@ -39,7 +39,7 @@ export default function LandingPage() {
             outcome: "Within the first 2 months, registrations doubled compared to before, with significantly lower cost per registration. The campaigns also boosted brand awareness in their region.",
             customerReview: "The creativity and attention to detail were outstanding. The response exceeded all expectations!",
             author: "Holistic Jeevandhara Foundation",
-            imageSrc: "holistic-jeevan-dhara-foundation-ad-result.jpg",
+            imageSrc: "holistic-jeevan-dhara-foundation-ad-result.webp",
             rating: 5,
         },
         {
@@ -50,7 +50,7 @@ export default function LandingPage() {
             outcome: "Now they receive direct orders from across the country, improving revenue and brand visibility significantly.",
             customerReview: "They built a professional eCommerce site that our team can actually manage. The difference is night and day.",
             author: "Anant Industries",
-            imageSrc: "https://i.postimg.cc/yYDJrDSn/Screenshot-2025-08-19-125906.png",
+            imageSrc: "https://i.postimg.cc/yYDJrDSn/Screenshot-2025-08-19-125906.webp",
             rating: 5,
         },
         {
@@ -61,7 +61,7 @@ export default function LandingPage() {
             outcome: "The logo has become a strong symbol for their business and is appreciated by partners and customers alike.",
             customerReview: "They delivered a clean, professional logo that perfectly communicates the trust and expertise our brand stands for.",
             author: "Salveza Pharmaceuticals Pvt Ltd",
-            imageSrc: "./salveza-logo-work.png",
+            imageSrc: "./salveza-logo-work.webp",
             rating: 5,
         }
     ];
@@ -361,7 +361,7 @@ export default function LandingPage() {
                         {/* Founder 1 */}
                         <div className="bg-white rounded-2xl shadow-lg p-8 text-center hover:shadow-2xl transition duration-300">
                             <img
-                                src="ranjan-photo.png" // replace with your image
+                                src="ranjan-photo.webp" // replace with your image
                                 alt="Ranjan Kumar"
                                 className="w-44 h-44 object-cover rounded-full mx-auto mb-6 shadow-md"
                             />
@@ -377,7 +377,7 @@ export default function LandingPage() {
                         {/* Founder 2 */}
                         <div className="bg-white rounded-2xl shadow-lg p-8 text-center hover:shadow-2xl transition duration-300">
                             <img
-                                src="nikhil-photo.jpg" // replace with your image
+                                src="nikhil-photo.webp" // replace with your image
                                 alt="Nikhil Raj Barnwal"
                                 className="w-44 h-44 object-cover rounded-full mx-auto mb-6 shadow-md"
                             />

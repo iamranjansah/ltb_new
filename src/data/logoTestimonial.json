@@ -2,32 +2,37 @@
   "logos": [
     {
       "brandName": "Shri Kuber Jewellers",
-      "url": "skj.png",
+      "url": "skj.webp",
       "altText": "The official Shri Kuber Jewellers logo",
-      "format": "PNG"
+      "format": "webp"
     },
     {
       "brandName": "Infinity",
-      "url": "infinity.png",
+      "url": "infinity.webp",
       "altText": "Infinity brand logo",
-      "format": "PNG"
+      "format": "webp"
     },
     {
       "brandName": "Holistic Jeevan Dhara Foundation",
-      "url": "holistic-jeevan-dhara-foundation.png",
+      "url": "holistic-jeevan-dhara-foundation.webp",
       "altText": "Holistic Jeevan Dhara Foundation logo",
-      "format": "PNG"
+      "format": "webp"
     },
     {
       "brandName": "Anant Industries",
-      "url": "priya-anant.jpeg",
+      "url": "priya-anant.webp",
       "altText": "Anant Industries logo",
-      "format": "PNG"
+      "format": "webp"
     },
     {
       "brandName": "Salveza Pharmaceuticals",
-      "url": "salveza-pharmaceuticals.png",
+      "url": "salveza-pharmaceuticals.webp",
       "altText": "Salveza Pharmaceuticals logo"
+    },
+    {
+      "brandName": "Cooliewale",
+      "url": "coolie-wale-client-lets-teamb.webp",
+      "altText": "coolie-wale-client-lets-teamb"
     }
   ]
 }

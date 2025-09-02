@@ -44,7 +44,7 @@ const Loader = () => {
             <div className="text-center logo-section">
                 <div className="mb-4 animate-bounce">
                     <img
-                        src="/logo(blue).png"
+                        src="/logo(blue).webp"
                         alt="Digital Agency Logo"
                         className="w-56 mx-auto object-contain logo-image filter drop-shadow-lg"
                     />

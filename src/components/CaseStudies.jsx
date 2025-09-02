@@ -1,7 +1,7 @@
-import React, { useState, useEffect } from 'react';
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
-import { faAngleRight, faLocationArrow } from '@fortawesome/free-solid-svg-icons';
-import { ChevronLeft, ChevronRight } from 'lucide-react';
+import React, {useEffect, useState} from 'react';
+import {FontAwesomeIcon} from '@fortawesome/react-fontawesome';
+import {faAngleRight, faLocationArrow} from '@fortawesome/free-solid-svg-icons';
+import {ChevronLeft, ChevronRight} from 'lucide-react';
 import {topProjects} from "../data/topProjects.json"
 import {useNavigate} from "react-router-dom";
 import {useCalendly} from "@/context/CalendlyContext.jsx";
@@ -22,16 +22,16 @@ const useSwipe = (onSwipeLeft, onSwipeRight, sensitivity = 50) => {
         setTouchEnd(null);
     };
 
-    return { onTouchStart: handleTouchStart, onTouchMove: handleTouchMove, onTouchEnd: handleTouchEnd };
+    return {onTouchStart: handleTouchStart, onTouchMove: handleTouchMove, onTouchEnd: handleTouchEnd};
 };
 
 
 const CaseStudies = () => {
     const navigate = useNavigate();
-    const { openCalendlyPopup } = useCalendly();
+    const {openCalendlyPopup} = useCalendly();
 
     const [currentSlide, setCurrentSlide] = useState(1);
-    const [dimensions, setDimensions] = useState({ cardWidthRem: 30, gapRem: 5 });
+    const [dimensions, setDimensions] = useState({cardWidthRem: 30, gapRem: 5});
 
     const projects = topProjects;
 
@@ -39,11 +39,11 @@ const CaseStudies = () => {
         const handleResize = () => {
             // ENHANCEMENT: Made mobile card slightly larger for better visuals
             if (window.innerWidth < 768) {
-                setDimensions({ cardWidthRem: 20, gapRem: 1.5 });
+                setDimensions({cardWidthRem: 20, gapRem: 1.5});
             } else if (window.innerWidth < 1024) {
-                setDimensions({ cardWidthRem: 22, gapRem: 4 });
+                setDimensions({cardWidthRem: 22, gapRem: 4});
             } else {
-                setDimensions({ cardWidthRem: 30, gapRem: 5 });
+                setDimensions({cardWidthRem: 30, gapRem: 5});
             }
         };
         handleResize();
@@ -63,7 +63,7 @@ const CaseStudies = () => {
     const swipeHandlers = useSwipe(nextSlide, prevSlide);
 
     const getSliderStyles = () => {
-        const { cardWidthRem, gapRem } = dimensions;
+        const {cardWidthRem, gapRem} = dimensions;
         const totalSlideWidthRem = cardWidthRem + gapRem;
         const offsetToCenterRem = cardWidthRem / 2;
         return {
@@ -81,17 +81,19 @@ const CaseStudies = () => {
                         </div>
                         {/* ENHANCEMENT: Responsive font size */}
                         <h1 className="font-lato text-3xl md:text-4xl lg:text-5xl font-semibold text-[#101a4b]">
-                            <FontAwesomeIcon icon={faAngleRight} className="text-[#B589D6] mr-1" />
+                            <FontAwesomeIcon icon={faAngleRight} className="text-[#B589D6] mr-1"/>
                             Our Client Projects
                         </h1>
                     </div>
 
                     <div className="flex-shrink-0 flex items-center gap-2">
-                        <button onClick={prevSlide} className="flex items-center justify-center w-12 h-12 bg-white border-2 border-purple-200 rounded-full hover:bg-purple-50 transition-all shadow-md">
-                            <ChevronLeft className="w-5 h-5 text-purple-600" />
+                        <button onClick={prevSlide}
+                                className="flex items-center justify-center w-12 h-12 bg-white border-2 border-purple-200 rounded-full hover:bg-purple-50 transition-all shadow-md">
+                            <ChevronLeft className="w-5 h-5 text-purple-600"/>
                         </button>
-                        <button onClick={nextSlide} className="flex items-center justify-center w-12 h-12 bg-purple-500 border-2 border-purple-500 rounded-full hover:bg-purple-600 transition-all shadow-md">
-                            <ChevronRight className="w-5 h-5 text-white" />
+                        <button onClick={nextSlide}
+                                className="flex items-center justify-center w-12 h-12 bg-purple-500 border-2 border-purple-500 rounded-full hover:bg-purple-600 transition-all shadow-md">
+                            <ChevronRight className="w-5 h-5 text-white"/>
                         </button>
                     </div>
                 </div>
@@ -100,13 +102,13 @@ const CaseStudies = () => {
                 <div className="relative w-full mt-12 md:mt-16 lg:mt-24" {...swipeHandlers}>
                     <div
                         className="flex items-center transition-transform duration-500 ease-in-out"
-                        style={{ ...getSliderStyles(), gap: `${dimensions.gapRem}rem` }}
+                        style={{...getSliderStyles(), gap: `${dimensions.gapRem}rem`}}
                     >
                         {projects.map((project, index) => (
                             <div
                                 key={project.id}
                                 className="flex-shrink-0"
-                                style={{ width: `${dimensions.cardWidthRem}rem` }}
+                                style={{width: `${dimensions.cardWidthRem}rem`}}
                             >
                                 <div
                                     className={`flex flex-col items-start justify-center gap-4 transition-all duration-500 ${
@@ -114,12 +116,13 @@ const CaseStudies = () => {
                                     }`}
                                 >
                                     <div
-                                        className={`p-2 border-4 rounded-3xl transition-all duration-300 ${ currentSlide === index ? 'border-purple-400 shadow-2xl shadow-purple-400/50' : 'border-transparent' }`}
+                                        className={`p-2 border-4 rounded-3xl transition-all duration-300 ${currentSlide === index ? 'border-purple-400 shadow-2xl shadow-purple-400/50' : 'border-transparent'}`}
                                     >
-                                        <img src={project.image} alt={project.title} className="rounded-2xl w-full h-auto aspect-[4/3] object-cover" />
+                                        <img src={project.image} alt={project.title}
+                                             className="rounded-2xl w-full h-auto aspect-[4/3] object-cover"/>
                                     </div>
                                     <div
-                                        className={`flex-col items-start justify-center gap-1 px-2 transition-opacity duration-300 ${ currentSlide === index ? 'flex opacity-100' : 'hidden opacity-0' }`}
+                                        className={`flex-col items-start justify-center gap-1 px-2 transition-opacity duration-300 ${currentSlide === index ? 'flex opacity-100' : 'hidden opacity-0'}`}
                                     >
                                         <h4 className="text-xl md:text-2xl font-bold font-lato">{project.title}</h4>
                                         <p className="text-sm sm:text-base text-gray-600">{project.shortDescription}</p>
@@ -130,17 +133,20 @@ const CaseStudies = () => {
                     </div>
                 </div>
 
+                {/* Button */}
                 <div className="mt-10">
-                    <button onClick={() => navigate("/portfolio")} className="rounded-full px-6 py-3 bg-purple-600 bg-gradient-to-tr from-purple-500 to-purple-300 text-white transition-all hover:cursor-pointer hover:scale-105 duration-300">
+                    <button onClick={() => navigate("/portfolio")}
+                            className="rounded-full px-6 py-3 bg-purple-600 bg-gradient-to-tr from-purple-500 to-purple-300 text-white transition-all hover:cursor-pointer hover:scale-105 duration-300">
                         View Full Portfolio
-                        <FontAwesomeIcon icon={faAngleRight} className="ml-2" />
+                        <FontAwesomeIcon icon={faAngleRight} className="ml-2"/>
                     </button>
                 </div>
             </div>
 
-            <div className="flex flex-col items-center justify-center bg-gradient-to-b from-[#101a4b] to-purple-400 w-full py-12 px-4 text-center text-white gap-6">
+            <div
+                className="flex flex-col items-center justify-center bg-gradient-to-b from-[#101a4b] to-purple-400 w-full py-12 px-4 text-center text-white gap-6">
                 <h3 className="text-2xl sm:text-3xl md:text-4xl font-semibold">
-                    Let’s Grow Together<br />Schedule Free Call Today !!
+                    Let’s Grow Together<br/>Schedule Free Call Today !!
                 </h3>
                 <button
                     onClick={openCalendlyPopup}
@@ -150,7 +156,7 @@ const CaseStudies = () => {
                                  flex items-center justify-center"
                 >
                     Free Consultation
-                    <FontAwesomeIcon icon={faLocationArrow} className="ml-2" />
+                    <FontAwesomeIcon icon={faLocationArrow} className="ml-2"/>
                 </button>
             </div>
         </div>

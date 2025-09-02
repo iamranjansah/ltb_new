@@ -1,4 +1,4 @@
-import React from 'react';
+import React, {useState} from 'react';
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faAngleRight, faCircleArrowDown, faLocationArrow } from "@fortawesome/free-solid-svg-icons";
 import Header from "./Header.jsx";
@@ -6,6 +6,11 @@ import {useCalendly} from "@/context/CalendlyContext.jsx";
 
 const HeroSection = () => {
     const { openCalendlyPopup } = useCalendly();
+    const [isPlaying, setIsPlaying] = useState(false);
+
+    const handlePlayClick = () => {
+        setIsPlaying(true);
+    };
 
     return (
         <>
@@ -28,7 +33,7 @@ const HeroSection = () => {
                                 Websites, SEO, Ads, Graphics & Videos – All in One Place to Drive Real Business Growth in Kolkata & Beyond.
                             </p>
                             <p className="text-xs sm:text-sm text-gray-300 mt-3 flex items-center justify-center gap-2">
-                                <img src={`verified.png`} alt="verified-icon" className="w-5 sm:w-6 md:w-8" />
+                                <img src={`verified.webp`} alt="verified-icon" className="w-5 sm:w-6 md:w-8" />
                                 Trusted by 20+ Growing Indian Businesses
                             </p>
                         </div>
@@ -61,21 +66,44 @@ const HeroSection = () => {
                     <div className="absolute left-1/2 top-3 sm:top-4 md:top-5 -translate-x-1/2 w-[95%] sm:w-[100%] lg:w-[750px] h-[180px] sm:h-[280px] md:h-[350px] lg:h-[405px] rounded-2xl bg-purple-300 z-20 blur-[0.04rem] shadow-md"></div>
                     <div className="absolute left-1/2 top-0 -translate-x-1/2 w-full lg:w-[800px] h-[180px] sm:h-[280px] md:h-[350px] lg:h-[400px] rounded-2xl bg-purple-600 z-30 shadow-md"></div>
 
-                    {/* Responsive video container - FIXED with padding approach */}
                     <div className="relative w-full lg:w-[800px] h-[180px] sm:h-[280px] md:h-[350px] lg:h-[400px] rounded-2xl bg-purple-600 p-1 lg:p-[10px] z-50 shadow-2xl">
-                        <div className="w-full h-full rounded-xl lg:rounded-lg overflow-hidden bg-black">
+                        <div className="w-full h-full rounded-xl lg:rounded-lg overflow-hidden bg-black relative group cursor-pointer">
+
+                            {/* Video iframe - conditionally rendered */}
                             <iframe
-                                src="https://player.vimeo.com/video/1115069254?autoplay=0&muted=0&controls=1&title=0&byline=0&portrait=0&pip=0&dnt=1"
-                                className="w-full h-full"
+                                id="vimeoPlayer"
+                                src={`https://player.vimeo.com/video/1115069254?autoplay=${isPlaying ? 1 : 0}&muted=0&controls=1&title=0&byline=0&portrait=0&pip=0&dnt=1`}
+                                className={`w-full h-full absolute top-0 left-0 transition-opacity duration-500 ${isPlaying ? 'opacity-100' : 'opacity-0 pointer-events-none'}`}
                                 frameBorder="0"
                                 allow="autoplay; fullscreen"
                                 allowFullScreen
                                 style={{
                                     display: 'block',
-                                    border: 'none',
-                                    pointerEvents: 'auto'
+                                    border: 'none'
                                 }}
                             ></iframe>
+
+                            {/* Custom thumbnail overlay - conditionally rendered */}
+                            {!isPlaying && (
+                                <div
+                                    id="thumbnail"
+                                    className="absolute inset-0 bg-cover bg-center bg-no-repeat"
+                                    style={{backgroundImage: 'url("/hero-section-img-lets-teamb.webp")'}}
+                                    onClick={handlePlayClick}
+                                >
+                                    {/* Overlay gradient */}
+                                    <div className="absolute inset-0 bg-black/30"></div>
+
+                                    {/* Play button */}
+                                    <div className="absolute inset-0 flex items-center justify-center">
+                                        <div className="bg-white bg-opacity-90 rounded-full p-4 lg:p-6 shadow-lg transform group-hover:scale-110 transition-transform duration-300">
+                                            <svg className="w-8 h-8 lg:w-12 lg:h-12 text-purple-600 ml-1" fill="currentColor" viewBox="0 0 24 24">
+                                                <path d="M8 5v14l11-7z"/>
+                                            </svg>
+                                        </div>
+                                    </div>
+                                </div>
+                            )}
                         </div>
                     </div>
                 </div>

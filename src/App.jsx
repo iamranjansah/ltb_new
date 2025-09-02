@@ -34,7 +34,7 @@ const App = () => {
                         notification
                         notificationDelay={5}
                         chatMessage="Hello! Let’s connect to discuss your project."
-                        avatar="/lets-teamb-logo.jpg"
+                        avatar="/lets-teamb-logo.webp"
                     />
                 )}
 

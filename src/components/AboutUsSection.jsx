@@ -39,7 +39,7 @@ const AboutUsSection = () => {
                 {/* Image Section */}
                 <div className="relative w-full lg:w-1/3">
                     <div className="lg:aspect-[8/9] w-full rounded-4xl shadow-lg shadow-purple-300 overflow-hidden">
-                        <img src="about-section.jpg" alt="about-us-img" className="object-cover w-full h-full" />
+                        <img src="about-section.webp" alt="about-us-img" className="object-cover w-full h-full" />
                     </div>
 
 
