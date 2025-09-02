@@ -30,7 +30,7 @@ const CaseStudies = () => {
     const navigate = useNavigate();
     const {openCalendlyPopup} = useCalendly();
 
-    const [currentSlide, setCurrentSlide] = useState(1);
+    const [currentSlide, setCurrentSlide] = useState(2);
     const [dimensions, setDimensions] = useState({cardWidthRem: 30, gapRem: 5});
 
     const projects = topProjects;
