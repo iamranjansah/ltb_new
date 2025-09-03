@@ -38,7 +38,7 @@ const PortfolioPage = () => {
                                 Transforming Ideas Into Digital Excellence.
                             </h2>
                             <p className="text-white mt-6 text-base sm:text-lg">
-                                At <span className={`font-semibold`}>Let’s Team B</span>, we believe every project is an opportunity to create impact. From startups to established enterprises, we’ve partnered with businesses across India to craft <span className={`font-semibold`}>websites, videos, and designs</span> that deliver measurable growth.
+                                At Let’s Team B, we believe every project is an opportunity to create impact. From startups to established enterprises, we’ve partnered with businesses across India to craft websites, videos, and designs that deliver measurable growth.
                             </p>
                         </div>
                         {/* Image */}
@@ -178,9 +178,6 @@ const PortfolioPage = () => {
                 {/* Logo Section */}
                 <div className="w-full bg-white px-6 sm:px-10 lg:px-20 py-16">
                     <div className="max-w-7xl mx-auto text-center">
-                        <h2 className="text-2xl sm:text-3xl font-lato font-bold text-[#101a4b] mb-10">
-                            Trusted By Leading Brands
-                        </h2>
                         <LogoTestimonial />
                     </div>
                 </div>

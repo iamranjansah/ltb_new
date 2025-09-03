@@ -45,7 +45,7 @@ const ClientSatisfaction = () => {
                             Client Satisfaction – Why Businesses Trust Let’s TeamB
                         </h1>
                         <p className="text-base text-gray-600">
-                            At <span className={`font-semibold`}>Let’s TeamB</span>, we believe our success is measured by our clients’ success. That’s why businesses across Kolkata and beyond choose us as their <span className={`font-semibold`}>digital marketing partner</span>. Our dedicated team provides unparalleled support, reliable solutions, and high-quality services that ensure your brand keeps growing.
+                            At Let’s TeamB, we believe our success is measured by our clients’ success. That’s why businesses across Kolkata and beyond choose us as their digital marketing partner. Our dedicated team provides unparalleled support, reliable solutions, and high-quality services that ensure your brand keeps growing.
                         </p>
 
                         {/* Sub-points */}

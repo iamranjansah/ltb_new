@@ -22,7 +22,7 @@ const AboutUsSection = () => {
                                 Our Journey, Vision, And Values
                             </h1>
                             <p className="text-sm sm:text-base lg:text-lg text-gray-700 w-full md:w-[90%] lg:w-[80%]">
-                                At <span className={`font-semibold`}>Let’s Team B</span>, we are a Kolkata-based digital marketing agency dedicated to helping businesses build their <span className={`font-semibold`}>complete digital presence</span>. From <span className={`font-semibold`}>web design and development</span> to <span className={`font-semibold`}>SEO, Google & Meta ads, content, graphics, and video editing</span>, we provide an all-in-one solution so you can focus on scaling your business.
+                                At Let’s Team B, we are a Kolkata-based digital marketing agency dedicated to helping businesses build their complete digital presence. From web design and development to SEO, Google & Meta ads, content, graphics, and video editing, we provide an all-in-one solution so you can focus on scaling your business.
                                 <br/>
                                     To become the most trusted digital marketing partner in Kolkata and India, helping businesses of all sizes leverage technology and creativity to grow faster, smarter, and stronger in today’s competitive market.
                             </p>
