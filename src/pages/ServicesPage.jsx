@@ -178,7 +178,7 @@ const ServicesPage = () => {
                         </div>
                         <div className="w-full lg:w-1/2">
                             <img
-                                src="https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=600&q=80"
+                                src="/services-img-lets-teamb.webp"
                                 alt="Digital Services"
                                 className="w-full max-w-md mx-auto rounded-2xl shadow-2xl"
                             />
@@ -243,13 +243,13 @@ const ServicesPage = () => {
                                         ))}
                                     </div>
 
-                                    <a
-                                        href="#"
-                                        className="mt-auto font-semibold text-purple-600 inline-flex items-center gap-2 group-hover:gap-3 transition-all duration-300"
+                                    <button
+                                        className="mt-auto font-semibold text-purple-600 inline-flex items-center gap-2 group-hover:gap-3 hover:cursor-pointer transition-all duration-300"
+                                        onClick={() => openPopup(service.name)}
                                     >
                                         Learn More
                                         <ArrowRight size={18} className="transition-transform group-hover:translate-x-1" />
-                                    </a>
+                                    </button>
                                 </div>
                             ))}
                         </div>

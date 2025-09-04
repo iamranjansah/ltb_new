@@ -31,7 +31,7 @@ const AboutUsPage = () => {
                         {/* Image */}
                         <div className="w-full lg:w-1/2">
                             <img
-                                src="about-img.webp"
+                                src="/about-img.webp"
                                 alt="About Us"
                                 className="w-full max-w-md mx-auto"
                             />
@@ -57,7 +57,7 @@ const AboutUsPage = () => {
                             {/* Image */}
                             <div className="flex justify-center">
                                 <img
-                                    src="./vision-img.webp"
+                                    src="/vision-img.webp"
                                     alt="Vision"
                                     className="rounded-3xl shadow-md w-full max-w-md lg:max-w-lg h-72 sm:h-80 object-cover"
                                 />
@@ -69,7 +69,7 @@ const AboutUsPage = () => {
                             {/* Image */}
                             <div className="flex justify-center order-last lg:order-first">
                                 <img
-                                    src="./mission-img.webp"
+                                    src="/mission-img.webp"
                                     alt="Mission"
                                     className="rounded-3xl shadow-md w-full max-w-md lg:max-w-lg h-72 sm:h-80 object-cover"
                                 />
@@ -102,7 +102,7 @@ const AboutUsPage = () => {
                         {/* Founder 1 */}
                         <div className="flex flex-col items-center text-center">
                             <img
-                                src="ranjan-photo.webp"
+                                src="/ranjan-photo.webp"
                                 alt="Ranjan Kumar"
                                 className="w-44 h-44 rounded-full object-cover shadow-md mb-6"
                             />
@@ -116,7 +116,7 @@ const AboutUsPage = () => {
                         {/* Founder 2 */}
                         <div className="flex flex-col items-center text-center">
                             <img
-                                src="nikhil-photo.webp"
+                                src="/nikhil-photo.webp"
                                 alt="Nikhil Raj Barnwal"
                                 className="w-44 h-44 rounded-full object-cover shadow-md mb-6"
                             />

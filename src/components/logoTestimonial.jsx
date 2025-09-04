@@ -44,7 +44,7 @@ const LogoTestimonial = () => {
                                     {/* Logo container */}
                                     <div className="relative p-6 w-full h-20 flex items-center justify-center">
                                         <img
-                                            src={logo.url}
+                                            src={`/${logo.url}`}
                                             alt={logo.altText}
                                             className="
                                                 max-h-18 max-w-[130px] sm:max-w-[140px] w-full h-auto

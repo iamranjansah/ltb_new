@@ -18,7 +18,7 @@ const Footer = () => {
                 {/* Logo & About + Social Links */}
                 <div className="flex flex-col items-start gap-6">
                     <div className="w-[150px]">
-                        <img src="logo.webp" alt="logo" className="w-full" />
+                        <img src="/logo-lets-teamb.webp" alt="logo" className="w-full" />
                     </div>
                     <p className="text-white/80 leading-relaxed">
                         A digital agency focused on creating unique and impactful online experiences to grow your business.

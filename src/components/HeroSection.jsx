@@ -33,7 +33,7 @@ const HeroSection = () => {
                                 Websites, SEO, Ads, Graphics & Videos – All in One Place to Drive Real Business Growth in Kolkata & Beyond.
                             </p>
                             <p className="text-xs sm:text-sm text-gray-300 mt-3 flex items-center justify-center gap-2">
-                                <img src={`verified.webp`} alt="verified-icon" className="w-5 sm:w-6 md:w-8" />
+                                <img src={`/verified.webp`} alt="verified-icon" className="w-5 sm:w-6 md:w-8" />
                                 Trusted by 10+ Growing Indian Businesses
                             </p>
                         </div>

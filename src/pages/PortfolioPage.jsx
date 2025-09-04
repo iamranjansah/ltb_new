@@ -44,7 +44,7 @@ const PortfolioPage = () => {
                         {/* Image */}
                         <div className="w-full lg:w-1/2">
                             <img
-                                src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=600&q=80"
+                                src="/portfolio-img-lets-teamb.webp"
                                 alt="Portfolio Showcase"
                                 className="w-full max-w-md mx-auto rounded-2xl shadow-2xl"
                             />
@@ -93,7 +93,7 @@ const PortfolioPage = () => {
                                 {/* Project Image */}
                                 <div className="relative overflow-hidden">
                                     <img
-                                        src={project.image}
+                                        src={`/${project.image}`}
                                         alt={project.title}
                                         className="w-full h-48 object-cover transition-transform duration-300 group-hover:scale-105"
                                     />

@@ -14,7 +14,7 @@ const Header = () => {
             {/* Top Row */}
             <div className="flex items-center justify-between w-full py-2">
                 <div className="w-[100px] lg:w-[150px] hover:cursor-pointer" onClick={() => navigate('/')}>
-                    <img src="./logo.webp" alt="logo" className="w-full" />
+                    <img src="/logo-lets-teamb.webp" alt="logo" className="w-full" />
                 </div>
 
                 {/* Desktop Menu */}

@@ -3,9 +3,6 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faAngleRight } from "@fortawesome/free-solid-svg-icons";
 
 const ClientSatisfaction = () => {
-    const mainImage = "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?w=800&q=80";
-    const decorationImage = "https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=800&q=80";
-
     return (
         <div className="flex items-center justify-center py-16 px-4 sm:px-6 lg:py-24 lg:px-8 font-poppins w-full overflow-hidden">
             <div className="flex flex-col items-center justify-center gap-16 lg:gap-20 max-w-7xl mx-auto">
@@ -18,7 +15,7 @@ const ClientSatisfaction = () => {
                         <div className="relative w-full max-w-md lg:max-w-none">
                             <div className="relative w-full h-72 sm:h-96 lg:h-[28rem] rounded-3xl shadow-lg overflow-hidden">
                                 <img
-                                    src={mainImage}
+                                    src={'/client-satisfaction-img1-lets-teamb.webp'}
                                     alt="Client satisfaction"
                                     className="object-cover w-full h-full rounded-3xl"
                                 />
@@ -27,7 +24,7 @@ const ClientSatisfaction = () => {
                             {/* Decorative overlay - hidden on mobile */}
                             <div className="hidden sm:block absolute -bottom-6 -right-6 w-28 h-36 md:w-48 md:h-56 lg:bottom-8 lg:right-[-2rem] lg:w-[12rem] lg:h-[14rem] rounded-3xl bg-gray-100 shadow-xl border-4 border-white">
                                 <img
-                                    src={decorationImage}
+                                    src={`/client-satisfaction-img2-lets-teamb.webp`}
                                     alt="Satisfied team"
                                     className="object-cover w-full h-full rounded-2xl"
                                 />

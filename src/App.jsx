@@ -1,5 +1,5 @@
 import React from 'react';
-import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import {BrowserRouter as Router, Routes, Route, useLocation} from 'react-router-dom';
 import Homepage from "./pages/Homepage.jsx";
 import { PopupProvider } from "./context/PopupContext.jsx";
 import PopupForm from "./components/PopupForm.jsx";
@@ -16,44 +16,46 @@ import PricingPage from "@/pages/PricingPage.jsx";
 import MetaGoogleAdEstimator from "@/pages/MetaGoogleAdEstimator.jsx";
 import ServicesPage from "@/pages/ServicesPage.jsx";
 import ContactUsPage from "@/pages/ContactUsPage.jsx";
+import TrailingSlashRedirect from "@/components/TrailingSlashRedirect.jsx";
 
 const App = () => {
+    const location = useLocation();
+
     return (
         <PopupProvider>
-            <Router>
-                <ScrollToTop />
-                <PopupForm />
+            <ScrollToTop />
+            <PopupForm />
 
-                {/* Show WhatsApp button on all pages EXCEPT Landing Page */}
-                {location.pathname !== "/join-us" && (
-                    <FloatingWhatsApp
-                        phoneNumber="+918084887770"
-                        accountName="Let's TeamB"
-                        allowEsc
-                        allowClickAway
-                        notification
-                        notificationDelay={5}
-                        chatMessage="Hello! Let’s connect to discuss your project."
-                        avatar="/lets-teamb-logo.webp"
-                    />
-                )}
+            <TrailingSlashRedirect />
+            {/* Show WhatsApp button on all pages EXCEPT Landing Page */}
+            {location.pathname !== "/join-us" && (
+                <FloatingWhatsApp
+                    phoneNumber="+918084887770"
+                    accountName="Let's TeamB"
+                    allowEsc
+                    allowClickAway
+                    notification
+                    notificationDelay={5}
+                    chatMessage="Hello! Let’s connect to discuss your project."
+                    avatar="/lets-teamb-logo.webp"
+                />
+            )}
 
-                <Routes>
-                    <Route path="/" element={<Homepage />} />
-                    <Route path="/about" element={<AboutUs />} />
-                    <Route path="/services" element={<ServicesPage />} />
-                    <Route path="/portfolio" element={<PortfolioPage />} />
-                    <Route path="/pricing" element={<PricingPage />} />
-                    <Route path="/contact" element={<ContactUsPage />} />
-                    <Route path="/privacy-policy" element={<PrivacyPolicyPage />} />
-                    <Route path="/terms-and-conditions" element={<TermsAndConditionsPage />} />
+            <Routes>
+                <Route path="*" element={<NotFoundPage />} />
+                <Route path="/" element={<Homepage />} />
+                <Route path="/about" element={<AboutUs />} />
+                <Route path="/services" element={<ServicesPage />} />
+                <Route path="/portfolio" element={<PortfolioPage />} />
+                <Route path="/pricing" element={<PricingPage />} />
+                <Route path="/contact" element={<ContactUsPage />} />
+                <Route path="/privacy-policy" element={<PrivacyPolicyPage />} />
+                <Route path="/terms-and-conditions" element={<TermsAndConditionsPage />} />
 
-                    <Route path="/ad-estimator" element={<MetaGoogleAdEstimator />} />
+                <Route path="/ad-estimator" element={<MetaGoogleAdEstimator />} />
 
-                    <Route path="/join-us" element={<LandingPage />} />
-                    <Route path="*" element={<NotFoundPage />} />
-                </Routes>
-            </Router>
+                <Route path="/join-us" element={<LandingPage />} />
+            </Routes>
         </PopupProvider>
     );
 };

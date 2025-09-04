@@ -118,7 +118,7 @@ const CaseStudies = () => {
                                     <div
                                         className={`p-2 border-4 rounded-3xl transition-all duration-300 ${currentSlide === index ? 'border-purple-400 shadow-2xl shadow-purple-400/50' : 'border-transparent'}`}
                                     >
-                                        <img src={project.image} alt={project.title}
+                                        <img src={`/${project.image}`} alt={project.title}
                                              className="rounded-2xl w-full h-auto aspect-[4/3] object-cover"/>
                                     </div>
                                     <div
