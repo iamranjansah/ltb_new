@@ -45,7 +45,7 @@ const OfferPopup = ({ delay = 15000, storageKey = "offer_popup_seen", dismissHou
                     onClick={handleOpenForm}
                 >
                     <img
-                        src="/offer-lets-teamb.jpg" // <-- replace with your offer image
+                        src="/offer-lets-teamb.webp" // <-- replace with your offer image
                         alt="Special Offer"
                         className="w-full h-auto rounded-xl shadow-lg hover:scale-103 transition-transform duration-300"
                     />
