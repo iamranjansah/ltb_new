@@ -22,8 +22,12 @@ import {
 } from "lucide-react";
 import {useCalendly} from "@/context/CalendlyContext.jsx";
 import {usePopup} from "@/context/PopupContext.jsx";
+import {Helmet} from "react-helmet";
+import seoConfig from "@/seo/seoConfig.js";
 
 const ServicesPage = () => {
+    const seo = seoConfig.services;
+
     const { openCalendlyPopup } = useCalendly();
     const {openPopup} = usePopup();
 
@@ -154,6 +158,13 @@ const ServicesPage = () => {
 
     return (
         <>
+            <Helmet>
+                <title>{seo.title}</title>
+                <meta name="description" content={seo.description} />
+                <meta name="keywords" content={seo.keywords} />
+                <link rel="canonical" href={seo.canonical} />
+            </Helmet>
+
             <div className="flex flex-col items-center justify-center font-poppins">
                 {/* Hero Section */}
                 <div className="w-full bg-gradient-to-b from-[#101a4b] to-purple-400">

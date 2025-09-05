@@ -18,6 +18,8 @@ import {
     Sparkles,
 } from "lucide-react";
 import {useCalendly} from "@/context/CalendlyContext.jsx";
+import {Helmet} from "react-helmet";
+import seoConfig from "../seo/seoConfig.js";
 
 // --- Data updated with new MRP logic ---
 // The originalPrice (MRP) is now 25% higher than the sale price (price).
@@ -191,12 +193,20 @@ const PricingPage = () => {
     const [openFaq, setOpenFaq] = useState(0);
     const { openPopup } = usePopup();
     const { openCalendlyPopup } = useCalendly();
+    const seo = seoConfig.pricing;
 
     // This is now only used for Individual Services
     const YEARLY_DISCOUNT_PERCENT = 20;
 
     return (
         <>
+            <Helmet>
+                <title>{seo.title}</title>
+                <meta name="description" content={seo.description} />
+                <meta name="keywords" content={seo.keywords} />
+                <link rel="canonical" href={seo.canonical} />
+            </Helmet>
+
             <div className="flex flex-col items-center justify-center font-poppins bg-white">
                 {/* Hero Section */}
                 <div className="w-full bg-gradient-to-b from-[#101a4b] to-purple-400">

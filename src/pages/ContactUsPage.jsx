@@ -4,8 +4,12 @@ import Footer from '../components/Footer.jsx';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faPhone, faEnvelope, faMapMarkerAlt, faPaperPlane } from '@fortawesome/free-solid-svg-icons';
 import { faLinkedin, faInstagram, faFacebook, faXTwitter } from '@fortawesome/free-brands-svg-icons';
+import seoConfig from "@/seo/seoConfig.js";
+import {Helmet} from "react-helmet";
 
 const ContactUsPage = () => {
+    const seo = seoConfig.contact;
+
     // --- START: Form logic from PopupForm ---
     const [formData, setFormData] = useState({
         name: "",
@@ -87,6 +91,13 @@ const ContactUsPage = () => {
 
     return (
         <>
+            <Helmet>
+                <title>{seo.title}</title>
+                <meta name="description" content={seo.description} />
+                <meta name="keywords" content={seo.keywords} />
+                <link rel="canonical" href={seo.canonical} />
+            </Helmet>
+
             <div className="flex flex-col items-center justify-center font-poppins bg-white">
                 {/* Hero Section */}
                 <div className="w-full bg-gradient-to-b from-[#101a4b] to-purple-400">

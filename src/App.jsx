@@ -17,6 +17,8 @@ import MetaGoogleAdEstimator from "@/pages/MetaGoogleAdEstimator.jsx";
 import ServicesPage from "@/pages/ServicesPage.jsx";
 import ContactUsPage from "@/pages/ContactUsPage.jsx";
 import TrailingSlashRedirect from "@/components/TrailingSlashRedirect.jsx";
+import HiringPage from "@/pages/HiringPage.jsx";
+import OfferPopup from "@/components/OfferPopUp.jsx";
 
 const App = () => {
     const location = useLocation();
@@ -49,6 +51,7 @@ const App = () => {
                 <Route path="/portfolio" element={<PortfolioPage />} />
                 <Route path="/pricing" element={<PricingPage />} />
                 <Route path="/contact" element={<ContactUsPage />} />
+                {/*<Route path="/careers" element={<HiringPage />} />*/}
                 <Route path="/privacy-policy" element={<PrivacyPolicyPage />} />
                 <Route path="/terms-and-conditions" element={<TermsAndConditionsPage />} />
 
@@ -56,6 +59,12 @@ const App = () => {
 
                 <Route path="/join-us" element={<LandingPage />} />
             </Routes>
+
+            <OfferPopup
+                delay={15000} // show after 15s
+                storageKey="letsteamb_offer_popup"
+                dismissHours={24} // don't show again for 24h if dismissed
+            />
         </PopupProvider>
     );
 };

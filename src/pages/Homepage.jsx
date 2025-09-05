@@ -3,7 +3,6 @@ import AboutUsSection from "../components/AboutUsSection.jsx";
 import ServicesSection from "../components/ServicesSection.jsx";
 import CaseStudies from "../components/CaseStudies.jsx";
 import ClientSatisfaction from "../components/ClientSatisfaction.jsx";
-import Blog from "../components/Blog.jsx";
 import FAQ from "../components/FAQ.jsx";
 import Footer from "../components/Footer.jsx";
 import Loader from "../components/Loader.jsx";

@@ -6,12 +6,16 @@ import { Eye, ExternalLink, Calendar, User, Tag, ArrowRight } from "lucide-react
 import {projects} from "../data/projectsData.json"
 import {usePopup} from "../context/PopupContext.jsx";
 import LogoTestimonial from "@/components/logoTestimonial.jsx";
+import seoConfig from "@/seo/seoConfig.js";
+import {Helmet} from "react-helmet";
 const categories = ["All", "Web", "Video Editing", "Graphic Designing", "Ads"];
 
 const PortfolioPage = () => {
     const [activeCategory, setActiveCategory] = useState("All");
 
     const {openPopup} = usePopup();
+
+    const seo = seoConfig.portfolio;
 
     const filteredProjects =
         activeCategory === "All"
@@ -24,6 +28,13 @@ const PortfolioPage = () => {
 
     return (
         <>
+            <Helmet>
+                <title>{seo.title}</title>
+                <meta name="description" content={seo.description} />
+                <meta name="keywords" content={seo.keywords} />
+                <link rel="canonical" href={seo.canonical} />
+            </Helmet>
+
             <div className="flex flex-col items-center justify-center font-poppins">
                 {/* Hero Section */}
                 <div className="w-full bg-gradient-to-b from-[#101a4b] to-purple-400">
