@@ -16,11 +16,9 @@ const HiringPage = () => {
         role: "",
         message: "",
     });
-    const [resume, setResume] = useState(null);
     const [isSubmitting, setIsSubmitting] = useState(false);
 
     const handleChange = (e) => setFormData({ ...formData, [e.target.id]: e.target.value });
-    const handleFileChange = (e) => setResume(e.target.files?.[0] ?? null);
 
     const handleSubmit = async (e) => {
         e.preventDefault();
@@ -34,11 +32,11 @@ const HiringPage = () => {
             payload.append("role", formData.role);
             payload.append("message", formData.message);
             payload.append("service", "Hiring Application");
-            if (resume) payload.append("resume", resume); // <-- file
+            payload.append("resumeLink", formData.resumeLink || "");
 
-            console.log(payload);
+            const scriptURL = "https://script.google.com/macros/s/AKfycbwvlifL_81DuImonuwnducdiB38ixldTs6F05C5YErI0sK5fayOEaAMTno2UN3c1Vy8/exec";
 
-            const response = await fetch("https://script.google.com/macros/s/AKfycbzlxJoGDa6LKPKYskWq49e08IrW6oZhWkyqvY8oHV3U-7dcoCELQCb9GKON3QXLNaoD/exec", {
+            const response = await fetch(scriptURL, {
                 method: "POST",
                 body: payload, // no Content-Type header; browser sets multipart boundary
             });
@@ -47,8 +45,7 @@ const HiringPage = () => {
 
             if (response.ok && result?.result === "success") {
                 alert("Application submitted successfully! 🎉");
-                setFormData({ name: "", email: "", phone: "", role: "", message: "" });
-                setResume(null);
+                setFormData({ name: "", email: "", phone: "", role: "", message: "", resumeLink: "" });
             } else {
                 throw new Error(result?.message || "Form submission failed.");
             }
@@ -124,9 +121,9 @@ const HiringPage = () => {
                                 <div className="flex flex-wrap gap-3">
                                     {roles.map((r) => (
                                         <span key={r} className="inline-flex items-center gap-2 px-4 py-2 bg-gray-100 rounded-full text-gray-700">
-                      <FontAwesomeIcon icon={faBriefcase} />
-                                            {r}
-                    </span>
+                                          <FontAwesomeIcon icon={faBriefcase} />
+                                                                {r}
+                                        </span>
                                     ))}
                                 </div>
                             </div>
@@ -135,7 +132,7 @@ const HiringPage = () => {
                         {/* Card 2: Application Form (with Resume Upload) */}
                         <div className="bg-white rounded-2xl shadow-lg p-8 lg:p-12">
                             <h2 className="text-3xl font-bold text-[#101a4b] mb-8">Apply Now</h2>
-                            <form onSubmit={handleSubmit} className="space-y-6" encType="multipart/form-data">
+                            <form onSubmit={handleSubmit} className="space-y-6">
                                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                                     <div>
                                         <label htmlFor="name" className="block text-sm font-medium text-gray-700 mb-2">Full Name</label>
@@ -205,27 +202,21 @@ const HiringPage = () => {
                                 </div>
 
                                 <div>
-                                    <label className="block text-sm font-medium text-gray-700 mb-2">
-                                        Upload Resume (PDF/DOC)
+                                    <label htmlFor="resumeLink" className="block text-sm font-medium text-gray-700 mb-2">
+                                        Resume Link (Google Drive / Dropbox / Other)
                                     </label>
-                                    <div className="flex items-center gap-3">
-                                        <label className="inline-flex items-center gap-2 px-4 py-2 bg-gray-100 rounded-lg border border-gray-300 cursor-pointer hover:bg-gray-200 transition">
-                                            <FontAwesomeIcon icon={faFileArrowUp} />
-                                            <span>Choose file</span>
-                                            <input
-                                                type="file"
-                                                name="resume"
-                                                accept=".pdf,.doc,.docx"
-                                                onChange={handleFileChange}
-                                                required
-                                                className="hidden"
-                                            />
-                                        </label>
-                                        <span className="text-sm text-gray-600 truncate max-w-[60%]">
-                                          {resume ? resume.name : "No file chosen"}
-                                        </span>
-                                    </div>
-                                    <p className="text-xs text-gray-500 mt-1">Max 10 MB. Accepted: .pdf, .doc, .docx</p>
+                                    <input
+                                        type="url"
+                                        id="resumeLink"
+                                        value={formData.resumeLink || ""}
+                                        onChange={(e) => setFormData({ ...formData, resumeLink: e.target.value })}
+                                        required
+                                        className="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 transition"
+                                        placeholder="https://drive.google.com/..."
+                                    />
+                                    <p className="text-xs text-gray-500 mt-1">
+                                        Please upload your resume to Google Drive (set to “Anyone with link can view”) and paste the link here.
+                                    </p>
                                 </div>
 
                                 <div>

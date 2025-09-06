@@ -1,5 +1,5 @@
 import React from 'react';
-import {BrowserRouter as Router, Routes, Route, useLocation} from 'react-router-dom';
+import {Routes, Route, useLocation} from 'react-router-dom';
 import Homepage from "./pages/Homepage.jsx";
 import { PopupProvider } from "./context/PopupContext.jsx";
 import PopupForm from "./components/PopupForm.jsx";
@@ -51,7 +51,7 @@ const App = () => {
                 <Route path="/portfolio" element={<PortfolioPage />} />
                 <Route path="/pricing" element={<PricingPage />} />
                 <Route path="/contact" element={<ContactUsPage />} />
-                {/*<Route path="/careers" element={<HiringPage />} />*/}
+                <Route path="/careers" element={<HiringPage />} />
                 <Route path="/privacy-policy" element={<PrivacyPolicyPage />} />
                 <Route path="/terms-and-conditions" element={<TermsAndConditionsPage />} />
 
@@ -61,7 +61,7 @@ const App = () => {
             </Routes>
 
             <OfferPopup
-                delay={15000} // show after 15s
+                delay={10000} // show after 15s
                 storageKey="letsteamb_offer_popup"
                 dismissHours={24} // don't show again for 24h if dismissed
             />

@@ -55,6 +55,14 @@ const seoConfig = {
             "ads estimator, ad spend calculator, ROI estimator, marketing budget tool, advertising cost calculator",
         canonical: "https://letsteamb.com/ads-estimator",
     },
+    hiring: {
+        title: "Careers at Let’s TeamB | Join Our Growing Team",
+        description:
+            "Looking to grow your career? Join Let’s TeamB and work on impactful projects in SEO, Google Ads, Web Development, Design, and more. Apply today and be part of our journey.",
+        keywords:
+            "Let’s TeamB careers, Join Let’s TeamB, jobs in SEO, jobs in Google Ads, Web developer jobs, graphic designer jobs, video editor jobs, marketing careers",
+        canonical: "https://letsteamb.com/careers",
+    }
 };
 
 export default seoConfig;
