@@ -7,15 +7,19 @@ import FAQ from "../components/FAQ.jsx";
 import Footer from "../components/Footer.jsx";
 import Loader from "../components/Loader.jsx";
 import LogoTestimonial from "../components/logoTestimonial.jsx";
-import { useEffect, useState } from "react";
+import React, { useEffect, useState } from "react";
 import { useLocation } from "react-router-dom";
 import TestimonialSection from "@/components/TestimonialSection.jsx";
 import WhyChooseUs from "@/components/WhyChooseUsSection.jsx";
+import {Helmet} from "react-helmet";
+import seoConfig from "@/seo/seoConfig.js";
 
 const Homepage = () => {
     const location = useLocation();
     const [isLoading, setIsLoading] = useState(true);
     const [showContent, setShowContent] = useState(false);
+
+    const seo = seoConfig.home;
 
     // Smooth scroll if hash exists
     useEffect(() => {
@@ -67,6 +71,13 @@ const Homepage = () => {
                 showContent ? "opacity-100" : "opacity-0"
             }`}
         >
+            <Helmet>
+                <title>{seo.title}</title>
+                <meta name="description" content={seo.description} />
+                <meta name="keywords" content={seo.keywords} />
+                <link rel="canonical" href={seo.canonical} />
+            </Helmet>
+
             <HeroSection />
             <LogoTestimonial />
             <AboutUsSection />
