@@ -5,7 +5,7 @@ import { PopupProvider } from "./context/PopupContext.jsx";
 import PopupForm from "./components/PopupForm.jsx";
 import AboutUs from "./pages/AboutUsPage.jsx";
 import PortfolioPage from "./pages/PortfolioPage.jsx";
-import BlogPage from "./pages/BlogPage.jsx";
+// import BlogPage from "./pages/BlogPage.jsx";
 import ScrollToTop from "./components/ScrollToTop.jsx";
 import LandingPage from "./pages/LandingPage.jsx";
 import PrivacyPolicyPage from "@/pages/PrivacyPolicy.jsx";
@@ -19,6 +19,7 @@ import ContactUsPage from "@/pages/ContactUsPage.jsx";
 import TrailingSlashRedirect from "@/components/TrailingSlashRedirect.jsx";
 import HiringPage from "@/pages/HiringPage.jsx";
 import OfferPopup from "@/components/OfferPopUp.jsx";
+import CustomPricingCalculator from "./pages/CustomPricingCalculator";
 
 const App = () => {
     const location = useLocation();
@@ -58,6 +59,11 @@ const App = () => {
                 <Route path="/ad-estimator" element={<MetaGoogleAdEstimator />} />
 
                 <Route path="/join-us" element={<LandingPage />} />
+                <Route
+  path="/price-cal"
+  element={<CustomPricingCalculator />}
+/>
+                
             </Routes>
 
             <OfferPopup

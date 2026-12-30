@@ -7,14 +7,14 @@ const seoConfig = {
             "Digital Marketing Agency Kolkata, SEO Services Kolkata, Website Development Kolkata, Google Ads Expert Kolkata, Reels Editing Service Kolkata, Branding Agency Kolkata, Let’s TeamB",
         canonical: "https://letsteamb.com",
     },
-    about: {
-        title: "About Us | Let’s TeamB",
-        description:
-            "Learn about Let’s TeamB, Kolkata’s trusted digital marketing agency specializing in SEO, Google Ads, Branding, and Web Development.",
-        keywords:
-            "About Let’s TeamB, Digital Marketing Experts Kolkata, SEO Agency Kolkata, Web Development Agency Kolkata",
-        canonical: "https://letsteamb.com/about",
-    },
+    
+about: {
+    title: "About Let'sTeamB | Digital Marketing Agency in Pune",
+    description: "Discover Let'sTeamB, a growing digital marketing and technology agency in Pune. We offer web development, SEO, Google Ads, Meta Ads, UGC video creation, video editing and creative solutions across India.",
+    keywords: "Digital Marketing Agency in Pune, Digital Marketing Company Pune, SEO Services Pune, Google Ads Agency Pune, Meta Ads Agency Pune, UGC Video Creation, Video Ads Production, Web Development Pune, Let'sTeamB",
+    canonical: "https://letsteamb.tech/about"
+},
+
     services: {
         title: "Digital Marketing Services in Kolkata | Let’s TeamB",
         description:
