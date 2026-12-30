@@ -116,7 +116,7 @@ const Footer = () => {
                             {services.map((service) => (
                                 <li key={service}>
                                     <Link
-                                        to="/#services"
+                                        to="/services"
                                         className="hover:text-white hover:translate-x-1 inline-block transition-all duration-300"
                                     >
                                         {service}
@@ -150,12 +150,12 @@ const Footer = () => {
                                 </Link>
                             </li>
                             <li>
-                                <Link to="/#services" className="hover:text-white transition-colors">
+                                <Link to="/services" className="hover:text-white transition-colors">
                                     Services
                                 </Link>
                             </li>
                             <li>
-                                <Link to="/#contact" className="hover:text-white transition-colors">
+                                <Link to="/contact" className="hover:text-white transition-colors">
                                     Contact Us
                                 </Link>
                             </li>
@@ -180,7 +180,7 @@ const Footer = () => {
                                     icon={faEnvelope}
                                     className="text-purple-200 text-base"
                                 />
-                                <span>hello@letsteamb.com</span>
+                                <span>letsteamb@gamil.com</span>
                             </a>
 
                             {/* Phone */}
@@ -212,7 +212,7 @@ const Footer = () => {
 
                         {/* Contact CTA */}
                         <Link
-                            to="/#contact"
+                            to="/contact"
                             className="inline-flex items-center gap-2 text-sm font-semibold text-purple-100 hover:text-white transition-colors mt-2"
                         >
                             Let's Talk
