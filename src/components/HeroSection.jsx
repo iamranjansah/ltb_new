@@ -300,7 +300,7 @@ const HeroSection = () => {
                         <div className="relative aspect-video">
                             {isPlaying ? (
                                 <iframe
-                                    src="https://player.vimeo.com/video/1115069254?autoplay=1&muted=0&controls=1&title=0&byline=0&portrait=0&pip=0&dnt=1"
+                                    src="https://player.vimeo.com/video/1259116466"
                                     title="Let'sTeamB Agency Showreel"
                                     className="absolute inset-0 w-full h-full"
                                     allow="autoplay; fullscreen; picture-in-picture"
@@ -314,7 +314,7 @@ const HeroSection = () => {
                                     className="absolute inset-0 w-full h-full group text-left"
                                 >
                                     <img
-                                        src="/hero-section-img-lets-teamb.webp"
+                                        src="/hero-section-img-lets-teamb.png"
                                         alt="Let'sTeamB creative agency showreel"
                                         className="absolute inset-0 w-full h-full object-cover opacity-70 group-hover:scale-105 transition-transform duration-700"
                                     />

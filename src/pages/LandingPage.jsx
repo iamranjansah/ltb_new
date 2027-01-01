@@ -289,7 +289,7 @@ export default function LandingPage() {
 
                             <div className="aspect-video overflow-hidden rounded-b-2xl bg-[#101a4b]">
                                 <iframe
-                                    src="https://www.youtube.com/embed/vB2LCDN4Hag?autoplay=0&controls=1&modestbranding=1&rel=0"
+                                    src="https://www.youtube.com/embed/6ODfyoODkV4?si=vWWvVrdmEG0RQNTx"
                                     title="Let'sTeamB - Digital Growth and Services"
                                     className="h-full w-full"
                                     loading="lazy"
@@ -940,10 +940,10 @@ export default function LandingPage() {
 
                             <div className="space-y-5 text-sm text-purple-100">
                                 <a
-                                    href="mailto:hello@letsteamb.com"
+                                    href="mailto:letsteamb@gmail.com"
                                     className="block break-all transition hover:text-[#c4a5ff]"
                                 >
-                                    hello@letsteamb.com
+                                    letsteamb@gmail.com
                                 </a>
 
                                 <a
